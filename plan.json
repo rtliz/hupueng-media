@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-11-28T19:18+07:00",
+ "updatedAt": "2026-11-29T15:14+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "011-neanderthal-disappearance",
+   "title": "นีแอนเดอร์ทัลหายไปไหน?",
+   "cat": "ดึกดำบรรพ์",
+   "date": "2026-11-29",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/011-neanderthal-disappearance/011-neanderthal-disappearance.mp4",
+   "drafted": false,
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5580322",
+    "https://www.nhm.ac.uk/discover/news/2024/december/neanderthals-homo-sapiens-interbred-within-past-50000-years.html",
+    "https://www.ucl.ac.uk/news/2022/sep/opinion-neanderthals-died-out-40000-years-ago-there-has-never-been-more-their-dna-earth"
+   ]
+  },
   {
    "id": "010-phuwiangosaurus",
    "title": "ไดโนเสาร์ยักษ์แห่งภูเวียง",
@@ -139,12 +152,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 11,
-   "cat": "ดึกดำบรรพ์",
-   "topic": "มนุษย์นีแอนเดอร์ทัลหายไปไหน?",
-   "date": "2026-11-29"
-  },
   {
    "n": 12,
    "cat": "ดึกดำบรรพ์",
