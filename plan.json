@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-11-29T15:14+07:00",
+ "updatedAt": "2026-11-30T15:15+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "012-first-use-of-fire",
+   "title": "คนใช้ไฟครั้งแรกเมื่อไหร่?",
+   "cat": "ดึกดำบรรพ์",
+   "date": "2026-11-30",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/012-first-use-of-fire/012-first-use-of-fire.mp4",
+   "drafted": false,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Control_of_fire_by_early_humans",
+    "https://pubmed.ncbi.nlm.nih.gov/22474385/",
+    "https://www.smithsonianmag.com/science-nature/the-earliest-example-of-hominid-fire-171693652/"
+   ]
+  },
   {
    "id": "011-neanderthal-disappearance",
    "title": "นีแอนเดอร์ทัลหายไปไหน?",
@@ -152,12 +165,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 12,
-   "cat": "ดึกดำบรรพ์",
-   "topic": "มนุษย์ยุคแรกใช้ไฟครั้งแรกเมื่อไหร่?",
-   "date": "2026-11-30"
-  },
   {
    "n": 13,
    "cat": "ดึกดำบรรพ์",
