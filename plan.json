@@ -1,7 +1,21 @@
 {
- "updatedAt": "2026-12-01T15:14+07:00",
+ "updatedAt": "2026-12-02T15:15+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "014-giant-ground-sloth",
+   "title": "สลอธยักษ์ใหญ่เท่าช้าง!",
+   "cat": "ดึกดำบรรพ์",
+   "date": "2026-12-02",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/014-giant-ground-sloth/014-giant-ground-sloth.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.floridamuseum.ufl.edu/science/scientists-have-figured-out-how-extinct-giant-ground-sloths-got-so-big-and-where-it-all-went-wrong/",
+    "https://www.nationalgeographic.com/science/article/the-majestic-megatherium",
+    "https://www.discoverwildlife.com/animal-facts/mammals/prehistoric-life/prehistoric-giant-ground-sloths",
+    "https://en.wikipedia.org/wiki/Megatherium"
+   ]
+  },
   {
    "id": "013-lascaux-cave",
    "title": "ถ้ำลาสโกซ์ พบได้ยังไง?",
@@ -179,12 +193,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 14,
-   "cat": "ดึกดำบรรพ์",
-   "topic": "สลอธยักษ์ที่สูงกว่าช้าง",
-   "date": "2026-12-02"
-  },
   {
    "n": 15,
    "cat": "ดึกดำบรรพ์",
