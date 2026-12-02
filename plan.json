@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T15:15+07:00",
+ "updatedAt": "2026-12-02T15:16+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -8,7 +8,7 @@
    "cat": "ดึกดำบรรพ์",
    "date": "2026-12-02",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/014-giant-ground-sloth/014-giant-ground-sloth.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.floridamuseum.ufl.edu/science/scientists-have-figured-out-how-extinct-giant-ground-sloths-got-so-big-and-where-it-all-went-wrong/",
     "https://www.nationalgeographic.com/science/article/the-majestic-megatherium",
