@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T15:15+07:00",
+ "updatedAt": "2026-12-03T15:16+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -8,7 +8,7 @@
    "cat": "ดึกดำบรรพ์",
    "date": "2026-12-03",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/015-pangaea/015-pangaea.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.britannica.com/place/Pangea",
     "https://earthobservatory.nasa.gov/features/Wegener/wegener_4.php",
