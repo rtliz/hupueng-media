@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-02T15:16+07:00",
+ "updatedAt": "2026-12-03T15:15+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "015-pangaea",
+   "title": "โลกเคยมีแผ่นดินผืนเดียว?",
+   "cat": "ดึกดำบรรพ์",
+   "date": "2026-12-03",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/015-pangaea/015-pangaea.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.britannica.com/place/Pangea",
+    "https://earthobservatory.nasa.gov/features/Wegener/wegener_4.php",
+    "https://www.livescience.com/amp/38218-facts-about-pangaea.html"
+   ]
+  },
   {
    "id": "014-giant-ground-sloth",
    "title": "สลอธยักษ์ใหญ่เท่าช้าง!",
@@ -193,12 +206,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 15,
-   "cat": "ดึกดำบรรพ์",
-   "topic": "ทวีปแพนเจีย โลกเคยมีแผ่นดินเดียว",
-   "date": "2026-12-03"
-  },
   {
    "n": 16,
    "cat": "อารยธรรมโบราณ",
