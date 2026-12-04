@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T15:14+07:00",
+ "updatedAt": "2026-12-04T15:15+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -8,7 +8,7 @@
    "cat": "อารยธรรมโบราณ",
    "date": "2026-12-04",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/016-pyramid-construction/016-pyramid-construction.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
     "https://en.wikipedia.org/wiki/Diary_of_Merer",
