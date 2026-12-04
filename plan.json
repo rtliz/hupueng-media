@@ -1,7 +1,21 @@
 {
- "updatedAt": "2026-12-03T15:16+07:00",
+ "updatedAt": "2026-12-04T15:14+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "016-pyramid-construction",
+   "title": "พีระมิดอียิปต์สร้างยังไง?",
+   "cat": "อารยธรรมโบราณ",
+   "date": "2026-12-04",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/016-pyramid-construction/016-pyramid-construction.mp4",
+   "drafted": false,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "https://en.wikipedia.org/wiki/Diary_of_Merer",
+    "https://www.nationalgeographic.com/history/article/giza-pyramids",
+    "https://www.britannica.com/video/226777/did-enslaved-people-build-the-pyramids"
+   ]
+  },
   {
    "id": "015-pangaea",
    "title": "โลกเคยมีแผ่นดินผืนเดียว?",
@@ -206,12 +220,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 16,
-   "cat": "อารยธรรมโบราณ",
-   "topic": "พีระมิดอียิปต์สร้างยังไง?",
-   "date": "2026-12-04"
-  },
   {
    "n": 17,
    "cat": "อารยธรรมโบราณ",
