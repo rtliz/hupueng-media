@@ -1,7 +1,21 @@
 {
- "updatedAt": "2026-12-04T15:15+07:00",
+ "updatedAt": "2026-12-05T15:13+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "017-pompeii-vesuvius",
+   "title": "ปอมเปอีถูกฝังได้ยังไง?",
+   "cat": "อารยธรรมโบราณ",
+   "date": "2026-12-05",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/017-pompeii-vesuvius/017-pompeii-vesuvius.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/",
+    "https://www.nationalgeographic.com/science/article/pompeii-mount-vesuvius-science-died-instantly-heat-bodies",
+    "https://www.scientificamerican.com/blog/rosetta-stones/how-pompeii-perished/",
+    "https://www.history.com/topics/ancient-history/pompeii"
+   ]
+  },
   {
    "id": "016-pyramid-construction",
    "title": "พีระมิดอียิปต์สร้างยังไง?",
@@ -220,12 +234,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 17,
-   "cat": "อารยธรรมโบราณ",
-   "topic": "ปอมเปอี เมืองที่ถูกฝังทั้งเป็นในวันเดียว",
-   "date": "2026-12-05"
-  },
   {
    "n": 18,
    "cat": "อารยธรรมโบราณ",
