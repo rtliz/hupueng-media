@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T15:12+07:00",
+ "updatedAt": "2026-12-06T15:13+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -8,7 +8,7 @@
    "cat": "อารยธรรมโบราณ",
    "date": "2026-12-06",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/018-egyptian-mummies/018-egyptian-mummies.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.nationalgeographic.com/history/magazine/2017/03-04/egyptian-mummification-technique-process-purpose/",
     "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/how-were-ancient-egyptians-mummified/",
