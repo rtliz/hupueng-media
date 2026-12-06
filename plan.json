@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-12-05T15:13+07:00",
+ "updatedAt": "2026-12-06T15:12+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "018-egyptian-mummies",
+   "title": "มัมมี่อียิปต์ทำยังไง?",
+   "cat": "อารยธรรมโบราณ",
+   "date": "2026-12-06",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/018-egyptian-mummies/018-egyptian-mummies.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.nationalgeographic.com/history/magazine/2017/03-04/egyptian-mummification-technique-process-purpose/",
+    "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/how-were-ancient-egyptians-mummified/",
+    "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/the-origins-of-mummification-in-ancient-egypt/"
+   ]
+  },
   {
    "id": "017-pompeii-vesuvius",
    "title": "ปอมเปอีถูกฝังได้ยังไง?",
@@ -234,12 +247,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 18,
-   "cat": "อารยธรรมโบราณ",
-   "topic": "มัมมี่อียิปต์ทำยังไง ทำไมต้องทำ?",
-   "date": "2026-12-06"
-  },
   {
    "n": 19,
    "cat": "เรื่องแปลกในอดีต",
