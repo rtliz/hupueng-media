@@ -1,7 +1,21 @@
 {
- "updatedAt": "2026-12-06T15:13+07:00",
+ "updatedAt": "2026-12-07T15:14+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "019-cleopatra-pyramids-moon",
+   "title": "คลีโอพัตราใกล้ยุคเราจริงไหม?",
+   "cat": "เรื่องแปลกในอดีต",
+   "date": "2026-12-07",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/019-cleopatra-pyramids-moon/019-cleopatra-pyramids-moon.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.worldhistory.org/image/15685/the-great-pyramid-of-giza-c-2560-bce/",
+    "https://www.worldhistory.org/cleopatra_vii/",
+    "https://ebsco.com/research-starters/history/cleopatra-vii-last-ptolemies-reigns",
+    "https://britannica.com/facts/Cleopatra-queen-of-Egypt"
+   ]
+  },
   {
    "id": "018-egyptian-mummies",
    "title": "มัมมี่อียิปต์ทำยังไง?",
@@ -247,12 +261,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 19,
-   "cat": "เรื่องแปลกในอดีต",
-   "topic": "คลีโอพัตราอยู่ใกล้ยุคเรามากกว่ายุคสร้างพีระมิดกิซา",
-   "date": "2026-12-07"
-  },
   {
    "n": 20,
    "cat": "ไทยและเอเชีย",
