@@ -1,7 +1,48 @@
 {
- "updatedAt": "2026-12-09T15:12+07:00",
+ "updatedAt": "2026-12-10T15:20+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "023-pink-lake-hillier",
+   "title": "ทะเลสาบสีชมพูเกิดจากอะไร?",
+   "cat": "",
+   "date": "2026-12-10",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/023-pink-lake-hillier/023-pink-lake-hillier.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.nationalgeographic.com/environment/article/western-australia-pink-lakes-travel",
+    "https://www.australiangeographic.com.au/news/2016/12/australias-pink-lakes/",
+    "https://museum.wa.gov.au/maritime-archaeology-db/sites/default/files/no._222_middle_and_boxer_islands_2.pdf",
+    "https://library.dbca.wa.gov.au/static/Journals/080052/080052-30.024.pdf"
+   ]
+  },
+  {
+   "id": "022-lightning-hotter-than-sun",
+   "title": "สายฟ้าร้อนกว่าดวงอาทิตย์?",
+   "cat": "",
+   "date": "2026-12-10",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/022-lightning-hotter-than-sun/022-lightning-hotter-than-sun.mp4",
+   "drafted": false,
+   "sources": [
+    "https://scijinks.gov/lightning/",
+    "https://www.weather.gov/safety/lightning-temperature",
+    "https://science.nasa.gov/sun/facts/",
+    "https://www.noaa.gov/stories/5-striking-facts-versus-myths-about-lightning-you-should-know"
+   ]
+  },
+  {
+   "id": "021-sharks-older-than-trees",
+   "title": "ฉลามเก่ากว่าต้นไม้จริงไหม?",
+   "cat": "ดึกดำบรรพ์",
+   "date": "2026-12-10",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/021-sharks-older-than-trees/021-sharks-older-than-trees.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees",
+    "https://www.discoverwildlife.com/prehistoric-life/are-sharks-older-than-trees",
+    "https://www.earthdate.org/files/000/003/914/EarthDate_377_C.pdf"
+   ]
+  },
   {
    "id": "020-mongkut-elephants-lincoln",
    "title": "ร.4 ส่งช้างให้ลินคอล์น?",
@@ -275,12 +316,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 21,
-   "cat": "ดึกดำบรรพ์",
-   "topic": "ฉลามมีบนโลกก่อนต้นไม้ต้นแรก",
-   "date": "2026-12-10"
-  },
   {
    "n": 22,
    "cat": "อารยธรรมโบราณ",
