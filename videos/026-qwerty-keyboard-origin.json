@@ -1,0 +1,49 @@
+{
+  "id": "026-qwerty-keyboard-origin",
+  "series": "midday",
+  "title": "ทำไมคีย์บอร์ดเรียง QWERTY?",
+  "sources": [
+    "https://www.smithsonianmag.com/history/the-qwerty-keyboard-will-never-die-where-did-the-150-year-old-design-come-from-49863249/",
+    "https://www.britannica.com/technology/Sholes-and-Glidden-typewriter",
+    "https://www.si.edu/object/sholes-glidden-type-writer:nmah_850542",
+    "https://guides.loc.gov/this-month-in-business-history/march/typewriter-production-began",
+    "https://blogs.loc.gov/inside_adams/2023/04/qwerty/"
+  ],
+  "scenes": [
+    {
+      "text": "ทำไมคีย์บอร์ดเรียงแบบ QWERTY|ไม่เรียงตาม A B C|เรื่องจริงเป็นอย่างไร?",
+      "video": "keyboard typing",
+      "image": "a hand typing on a computer keyboard in soft light"
+    },
+    {
+      "text": "เล่ากันว่าแยกอักษรที่ใช้บ่อย|ให้ห่างกัน|ก้านพิมพ์จะได้ไม่ติดกัน",
+      "video": "old typewriter keys",
+      "image": "close view of round keys on an antique typewriter"
+    },
+    {
+      "text": "โชลส์ผู้ประดิษฐ์|เครื่องพิมพ์ดีด|ได้สิทธิบัตรปี 1868|ร่วมกับอีกสองคน",
+      "image": "a nineteenth century inventor's workshop with a wooden prototype typewriter on a bench"
+    },
+    {
+      "text": "ปี 1873 โชลส์ขายสิทธิบัตร|ให้เรมิงตัน|ราคา 12,000 ดอลลาร์",
+      "image": "a nineteenth century office with rows of black typewriters on wooden desks"
+    },
+    {
+      "text": "แต่เรื่องก้านติดกัน|นักประวัติศาสตร์ยังเถียงกัน|จึงยังไม่ฟันธง",
+      "video": "typewriter closeup",
+      "image": "metal typebars of an old typewriter arranged in a circle, close view"
+    },
+    {
+      "text": "มีนักวิจัยเสนอว่า|เรียงเพื่อช่วยพนักงานโทรเลข|ที่ถอดรหัสมอร์ส",
+      "video": "morse code telegraph key",
+      "image": "an old brass telegraph key on a wooden table"
+    },
+    {
+      "text": "ปี 1893 ผู้ผลิตรายใหญ่รวมกิจการ|ใช้ QWERTY เป็นมาตรฐาน|ทุกวันนี้ไร้เหตุผลทางกลไกแล้ว|กดติดตาม หูผึ่ง ไว้นะ",
+      "video": "laptop keyboard",
+      "image": "a modern laptop keyboard seen from above"
+    }
+  ],
+  "youtube_title": "ทำไมคีย์บอร์ดเรียง QWERTY? ความจริงที่หลายคนเข้าใจผิด ⌨️🤔 #shorts",
+  "caption": "คีย์บอร์ดเรียงแบบนี้เพื่อให้พิมพ์ช้าลงจริงไหม? ฟังสิ่งที่หลักฐานบอกในคลิปนี้\n\nข้อมูลอ้างอิงจาก Smithsonian, Britannica และหอสมุดรัฐสภาสหรัฐฯ · วิดีโอบางส่วนจาก Pixabay · ภาพบางส่วนสร้างด้วย AI\n#หูผึ่ง #หูผึ่งที่มา #QWERTY #ที่มาของสิ่งต่างๆ #ความรู้รอบตัว #shorts"
+}

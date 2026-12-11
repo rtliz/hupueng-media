@@ -1,7 +1,48 @@
 {
- "updatedAt": "2026-12-10T15:22+07:00",
+ "updatedAt": "2026-12-11T15:26+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "026-qwerty-keyboard-origin",
+   "title": "ทำไมคีย์บอร์ดเรียง QWERTY?",
+   "cat": "",
+   "date": "2026-12-11",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/026-qwerty-keyboard-origin/026-qwerty-keyboard-origin.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.smithsonianmag.com/history/the-qwerty-keyboard-will-never-die-where-did-the-150-year-old-design-come-from-49863249/",
+    "https://www.britannica.com/technology/Sholes-and-Glidden-typewriter",
+    "https://www.si.edu/object/sholes-glidden-type-writer:nmah_850542",
+    "https://guides.loc.gov/this-month-in-business-history/march/typewriter-production-began"
+   ]
+  },
+  {
+   "id": "025-sunlight-eight-minutes",
+   "title": "แสงแดดเดินทางมากี่นาที?",
+   "cat": "",
+   "date": "2026-12-11",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/025-sunlight-eight-minutes/025-sunlight-eight-minutes.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.britannica.com/science/How-long-does-sunlight-take-to-travel-from-the-Sun-to-Earth",
+    "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/",
+    "https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth",
+    "https://science.nasa.gov/earth/facts/"
+   ]
+  },
+  {
+   "id": "024-deir-el-medina-absences",
+   "title": "ช่างสุสานขาดงานเพราะอะไร?",
+   "cat": "อารยธรรมโบราณ",
+   "date": "2026-12-11",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/024-deir-el-medina-absences/024-deir-el-medina-absences.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.britishmuseum.org/collection/object/Y_EA5634",
+    "https://www.csmc.uni-hamburg.de/publications/aom/mom/54-en.html",
+    "https://artsandculture.google.com/asset/limestone-ostrakon-with-a-register-of-workmen-s-absences/NQH9qIBqeBg6Pg"
+   ]
+  },
   {
    "id": "023-pink-lake-hillier",
    "title": "ทะเลสาบสีชมพูเกิดจากอะไร?",
@@ -316,12 +357,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 22,
-   "cat": "อารยธรรมโบราณ",
-   "topic": "คนงานอียิปต์ลางานเพราะต้มเบียร์และโดนแมงป่องต่อย (บันทึกเดียร์เอลเมดีนา)",
-   "date": "2026-12-11"
-  },
   {
    "n": 23,
    "cat": "สิ่งประดิษฐ์",
