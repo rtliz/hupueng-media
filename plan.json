@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T15:26+07:00",
+ "updatedAt": "2026-12-11T15:27+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -8,7 +8,7 @@
    "cat": "",
    "date": "2026-12-11",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/026-qwerty-keyboard-origin/026-qwerty-keyboard-origin.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.smithsonianmag.com/history/the-qwerty-keyboard-will-never-die-where-did-the-150-year-old-design-come-from-49863249/",
     "https://www.britannica.com/technology/Sholes-and-Glidden-typewriter",
@@ -22,7 +22,7 @@
    "cat": "",
    "date": "2026-12-11",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/025-sunlight-eight-minutes/025-sunlight-eight-minutes.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.britannica.com/science/How-long-does-sunlight-take-to-travel-from-the-Sun-to-Earth",
     "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/",
@@ -36,7 +36,7 @@
    "cat": "อารยธรรมโบราณ",
    "date": "2026-12-11",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/024-deir-el-medina-absences/024-deir-el-medina-absences.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.britishmuseum.org/collection/object/Y_EA5634",
     "https://www.csmc.uni-hamburg.de/publications/aom/mom/54-en.html",
