@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T15:23+07:00",
+ "updatedAt": "2026-12-12T15:24+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -8,7 +8,7 @@
    "cat": "",
    "date": "2026-12-12",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/029-derinkuyu-underground-city/029-derinkuyu-underground-city.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.history.com/articles/derinkuyu-turkey-underground-city",
     "https://www.smithsonianmag.com/smart-news/huge-underground-city-refuge-early-christians-turkey-180980090/",
@@ -21,7 +21,7 @@
    "cat": "",
    "date": "2026-12-12",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/028-goldfish-memory/028-goldfish-memory.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://link.springer.com/article/10.1007/s10071-014-0761-0",
     "https://researchers.mq.edu.au/en/publications/fish-intelligence-sentience-and-ethics/",
@@ -35,7 +35,7 @@
    "cat": "สิ่งประดิษฐ์",
    "date": "2026-12-12",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/027-zhang-heng-seismoscope/027-zhang-heng-seismoscope.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.usgs.gov/faqs/what-was-first-instrument-actually-recorded-earthquake",
     "https://www.history.com/articles/han-dynasty-inventions",
