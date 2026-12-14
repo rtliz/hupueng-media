@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T15:25+07:00",
+ "updatedAt": "2026-12-14T15:26+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -8,7 +8,7 @@
    "cat": "",
    "date": "2026-12-14",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/033-salar-de-uyuni/033-salar-de-uyuni.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.esa.int/ESA_Multimedia/Images/2017/09/Proba-V_images_Salar_de_Uyuni",
     "https://science.nasa.gov/earth/earth-observatory/a-salt-bath-in-bolivia-149502/",
@@ -22,7 +22,7 @@
    "cat": "",
    "date": "2026-12-14",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/032-banana-berry-strawberry/032-banana-berry-strawberry.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.arboretum.purdue.edu/explorer/definitions/berry/",
     "https://source.colostate.edu/?s=berry",
@@ -35,7 +35,7 @@
    "cat": "ไทยและเอเชีย",
    "date": "2026-12-14",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/031-thum-mong-time-words/031-thum-mong-time-words.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.silpa-mag.com/culture/article_122812",
     "https://www.silpa-mag.com/history/article_7703",
