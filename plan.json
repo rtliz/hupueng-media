@@ -1,7 +1,21 @@
 {
- "updatedAt": "2026-12-15T20:30+07:00",
+ "updatedAt": "2026-12-15T20:35+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "039-great-wall-from-space",
+   "title": "กำแพงจีนเห็นจากอวกาศ?",
+   "cat": "",
+   "date": "2026-12-15",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/039-great-wall-from-space/039-great-wall-from-space.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.nasa.gov/image-article/great-wall",
+    "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf",
+    "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972694"
+   ]
+  },
   {
    "id": "038-why-sky-is-blue",
    "title": "ทำไมท้องฟ้าเป็นสีฟ้า?",
