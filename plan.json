@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:21+07:00",
+ "updatedAt": "2026-12-15T17:42+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -16,16 +16,16 @@
    ]
   },
   {
-   "id": "035-sharks-older-than-trees",
-   "title": "ฉลามเกิดก่อนต้นไม้จริงไหม?",
+   "id": "035-octopus-three-hearts",
+   "title": "หมึกยักษ์มี 3 หัวใจจริงไหม?",
    "cat": "",
    "date": "2026-12-15",
-   "video": "https://github.com/rtliz/hupueng-media/releases/download/035-sharks-older-than-trees/035-sharks-older-than-trees.mp4",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/035-octopus-three-hearts/035-octopus-three-hearts.mp4",
    "drafted": true,
    "sources": [
-    "https://www.nature.com/articles/s41586-022-05233-8",
-    "https://www.nature.com/articles/nature05705",
-    "https://nysm.nysed.gov/paleontology/paleobotany/news/re-examining-earths-oldest-trees"
+    "https://www.smithsonianmag.com/science-nature/ten-curious-facts-about-octopuses-7625828/",
+    "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+    "https://www.scientificamerican.com/blog/octopus-chronicles/octopuses-survive-sub-zero-temps-thanks-to-specialized-blue-blood/"
    ]
   },
   {
