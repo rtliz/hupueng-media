@@ -1,7 +1,46 @@
 {
- "updatedAt": "2026-12-14T15:26+07:00",
+ "updatedAt": "2026-12-15T15:20+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "036-who-invented-zero",
+   "title": "ใครเป็นคนคิดเลข 0?",
+   "cat": "",
+   "date": "2026-12-15",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/036-who-invented-zero/036-who-invented-zero.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.eurekalert.org/news-releases/482615",
+    "https://www.smithsonianmag.com/smart-news/dating-ancient-indian-text-gives-new-timeline-history-zero-180964896/",
+    "https://journals.library.ualberta.ca/hssa/index.php/hssa/article/view/22"
+   ]
+  },
+  {
+   "id": "035-sharks-older-than-trees",
+   "title": "ฉลามเกิดก่อนต้นไม้จริงไหม?",
+   "cat": "",
+   "date": "2026-12-15",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/035-sharks-older-than-trees/035-sharks-older-than-trees.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.nature.com/articles/s41586-022-05233-8",
+    "https://www.nature.com/articles/nature05705",
+    "https://nysm.nysed.gov/paleontology/paleobotany/news/re-examining-earths-oldest-trees"
+   ]
+  },
+  {
+   "id": "034-trex-closer-to-us-than-stegosaurus",
+   "title": "ทีเร็กซ์ใกล้เรากว่าไหม?",
+   "cat": "ดึกดำบรรพ์",
+   "date": "2026-12-15",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/034-trex-closer-to-us-than-stegosaurus/034-trex-closer-to-us-than-stegosaurus.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.smithsonianmag.com/science-nature/when-tyrannosaurus-chomped-sauropods-67170161/",
+    "https://australian.museum/learn/dinosaurs/fact-sheets/tyrannosaurus-rex/",
+    "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html"
+   ]
+  },
   {
    "id": "033-salar-de-uyuni",
    "title": "ทะเลเกลือกลายเป็นกระจก",
@@ -450,12 +489,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 26,
-   "cat": "ดึกดำบรรพ์",
-   "topic": "ทีเร็กซ์อยู่ใกล้ยุคเรามากกว่าสเตโกซอรัส",
-   "date": "2026-12-15"
-  },
   {
    "n": 27,
    "cat": "อารยธรรมโบราณ",
