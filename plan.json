@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:20+07:00",
+ "updatedAt": "2026-12-15T15:21+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -8,7 +8,7 @@
    "cat": "",
    "date": "2026-12-15",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/036-who-invented-zero/036-who-invented-zero.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.eurekalert.org/news-releases/482615",
     "https://www.smithsonianmag.com/smart-news/dating-ancient-indian-text-gives-new-timeline-history-zero-180964896/",
@@ -21,7 +21,7 @@
    "cat": "",
    "date": "2026-12-15",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/035-sharks-older-than-trees/035-sharks-older-than-trees.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.nature.com/articles/s41586-022-05233-8",
     "https://www.nature.com/articles/nature05705",
@@ -34,7 +34,7 @@
    "cat": "ดึกดำบรรพ์",
    "date": "2026-12-15",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/034-trex-closer-to-us-than-stegosaurus/034-trex-closer-to-us-than-stegosaurus.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.smithsonianmag.com/science-nature/when-tyrannosaurus-chomped-sauropods-67170161/",
     "https://australian.museum/learn/dinosaurs/fact-sheets/tyrannosaurus-rex/",
