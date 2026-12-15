@@ -1,7 +1,21 @@
 {
- "updatedAt": "2026-12-15T20:40+07:00",
+ "updatedAt": "2026-12-15T20:47+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "041-darvaza-gates-of-hell",
+   "title": "ประตูนรกกลางทะเลทราย",
+   "cat": "",
+   "date": "2026-12-15",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/041-darvaza-gates-of-hell/041-darvaza-gates-of-hell.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.nationalgeographic.com/adventure/article/140716-door-to-hell-darvaza-crater-george-kourounis-expedition",
+    "https://eartharxiv.org/repository/view/9468/",
+    "https://satlib.cira.colostate.edu/weather_media/fires-reduce-in-the-darvaza-gas-crater",
+    "https://newatlas.com/environment/darvaza-gas-crater-door-to-hell-closing/"
+   ]
+  },
   {
    "id": "040-ten-percent-brain-myth",
    "title": "ใช้สมองแค่ 10% จริงไหม?",
