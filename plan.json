@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T20:47+07:00",
+ "updatedAt": "2026-12-15T20:55+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -8,7 +8,7 @@
    "cat": "",
    "date": "2026-12-15",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/041-darvaza-gates-of-hell/041-darvaza-gates-of-hell.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.nationalgeographic.com/adventure/article/140716-door-to-hell-darvaza-crater-george-kourounis-expedition",
     "https://eartharxiv.org/repository/view/9468/",
@@ -22,7 +22,7 @@
    "cat": "",
    "date": "2026-12-15",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/040-ten-percent-brain-myth/040-ten-percent-brain-myth.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
     "https://www.plymouth.ac.uk/discover/myths-of-the-brain",
@@ -35,7 +35,7 @@
    "cat": "",
    "date": "2026-12-15",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/039-great-wall-from-space/039-great-wall-from-space.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.nasa.gov/image-article/great-wall",
     "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf",
@@ -49,7 +49,7 @@
    "cat": "",
    "date": "2026-12-15",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/038-why-sky-is-blue/038-why-sky-is-blue.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://spaceplace.nasa.gov/blue-sky/",
     "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue",
@@ -63,7 +63,7 @@
    "cat": "อารยธรรมโบราณ",
    "date": "2026-12-15",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/037-oldest-joke-sumerian/037-oldest-joke-sumerian.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://wlv.ac.uk/news-and-events/latest-news/2008/august-2008/the-worlds-ten-oldest-jokes-revealed.php",
     "https://www.guinnessworldrecords.com/world-records/491582-oldest-joke",
