@@ -1,0 +1,50 @@
+{
+  "id": "038-why-sky-is-blue",
+  "series": "knowledge",
+  "title": "ทำไมท้องฟ้าเป็นสีฟ้า?",
+  "sources": [
+    "https://spaceplace.nasa.gov/blue-sky/",
+    "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue",
+    "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
+    "https://www.scientificamerican.com/article/why-is-the-sky-blue",
+    "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
+  ],
+  "scenes": [
+    {
+      "text": "ทำไมท้องฟ้าเป็นสีฟ้า|แล้วทำไมไม่เป็นสีม่วง?|คำตอบซ่อนอยู่|ในอากาศรอบตัวเรา",
+      "video": "blue sky clouds",
+      "image": "a wide bright blue sky with a few small white clouds above a green field"
+    },
+    {
+      "text": "แสงอาทิตย์ดูเป็นสีขาว|แต่มีทุกสีของรุ้งผสมกัน|แต่ละสีคลื่นยาวไม่เท่ากัน",
+      "video": "rainbow landscape",
+      "image": "a glass prism on a dark table splitting a beam of white light into rainbow colors"
+    },
+    {
+      "text": "พอแสงเข้าสู่บรรยากาศ|ก็ชนโมเลกุลของก๊าซ|แล้วกระเจิงไปทุกทิศ",
+      "video": "sun rays sky",
+      "image": "sunlight entering the thin blue atmosphere of planet Earth seen from space"
+    },
+    {
+      "text": "แสงสีฟ้ามีคลื่นสั้น|จึงกระเจิงมากกว่าสีแดง|เกือบ 10 เท่า|เราเลยเห็นฟ้าเป็นสีฟ้า",
+      "video": "clear sky mountains",
+      "image": "a clear deep blue sky over snowy mountains"
+    },
+    {
+      "text": "สีม่วงกระเจิงมากกว่าอีก|แต่ในแสงแดดมีน้อยกว่า|และตาเราไวต่อสีม่วง|น้อยกว่าสีฟ้า",
+      "video": "human eye closeup",
+      "image": "extreme close up of one human eye with a brown iris looking at bright light"
+    },
+    {
+      "text": "ตอนเย็นแสงผ่านอากาศหนาขึ้น|สีฟ้ากระเจิงหายไปก่อน|เหลือสีแดงกับเหลืองถึงตาเรา",
+      "video": "sunset sea",
+      "image": "a red and golden sunset over a calm sea"
+    },
+    {
+      "text": "แต่บนดาวอังคารกลับกัน|กลางวันฟ้าออกสีส้ม|พระอาทิตย์ตกกลับเป็นสีฟ้า|กดติดตาม หูผึ่ง ไว้นะ",
+      "image": "sunset on Mars, a small white sun near the horizon with a soft blue glow around it, rocky desert ground, no people, no buildings"
+    }
+  ],
+  "youtube_title": "ทำไมท้องฟ้าเป็นสีฟ้า ไม่ใช่สีม่วง? 🌤️💙 #shorts",
+  "caption": "ทำไมท้องฟ้าถึงเป็นสีฟ้า ทั้งที่สีม่วงกระเจิงมากกว่า? ดูจนจบแล้วจะรู้ว่าดาวอังคารมีพระอาทิตย์ตกสีฟ้า\n\nข้อมูลอ้างอิงจาก NASA, NOAA และ Royal Museums Greenwich · วิดีโอบางส่วนจาก Pixabay · ภาพบางส่วนสร้างด้วย AI\n#หูผึ่ง #หูผึ่งความรู้ #ท้องฟ้า #ความรู้รอบตัว #รู้หรือไม่ #shorts"
+}

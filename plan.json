@@ -1,7 +1,21 @@
 {
- "updatedAt": "2026-12-15T20:23+07:00",
+ "updatedAt": "2026-12-15T20:30+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "038-why-sky-is-blue",
+   "title": "ทำไมท้องฟ้าเป็นสีฟ้า?",
+   "cat": "",
+   "date": "2026-12-15",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/038-why-sky-is-blue/038-why-sky-is-blue.mp4",
+   "drafted": false,
+   "sources": [
+    "https://spaceplace.nasa.gov/blue-sky/",
+    "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue",
+    "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
+    "https://www.scientificamerican.com/article/why-is-the-sky-blue"
+   ]
+  },
   {
    "id": "037-oldest-joke-sumerian",
    "title": "มุกตลกเก่าที่สุดในโลก",
