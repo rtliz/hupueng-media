@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T20:58+07:00",
+ "updatedAt": "2026-12-16T21:05+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -8,6 +8,20 @@
    "cat": "",
    "date": "2026-12-16",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/046-giants-causeway/046-giants-causeway.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.bgs.ac.uk/discovering-geology/maps-and-resources/office-geology/the-giants-causeway-and-causeway-coast/",
+    "https://unesco.org.uk/our-sites/world-heritage-sites/giants-causeway-and-causeway-coast",
+    "https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway/history-of-giants-causeway",
+    "https://www.nationaltrust.org.uk/services/media/giants-causeway-damaged-by-coins"
+   ]
+  },
+  {
+   "id": "046-giants-causeway-columns",
+   "title": "เสาหินหกเหลี่ยม ใครสร้าง?",
+   "cat": "",
+   "date": "2026-12-16",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/046-giants-causeway-columns/046-giants-causeway-columns.mp4",
    "drafted": false,
    "sources": [
     "https://www.bgs.ac.uk/discovering-geology/maps-and-resources/office-geology/the-giants-causeway-and-causeway-coast/",
@@ -42,6 +56,20 @@
     "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=50491",
     "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
     "https://www.livescience.com/44964-why-60-minutes-in-an-hour.html"
+   ]
+  },
+  {
+   "id": "043-blue-whale-size",
+   "title": "วาฬสีน้ำเงินใหญ่แค่ไหน?",
+   "cat": "",
+   "date": "2026-12-16",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/043-blue-whale-size/043-blue-whale-size.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.fisheries.noaa.gov/species/blue-whale",
+    "https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale",
+    "https://www.pmel.noaa.gov/acoustics/whales/whale-biology-blue.html",
+    "https://ocean.si.edu/ocean-life/marine-mammals/what-largest-whale-cetacea-size-comparison-chart"
    ]
   },
   {
