@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T20:52+07:00",
+ "updatedAt": "2026-12-16T20:58+07:00",
  "postTime": "18:00",
  "episodes": [
   {
@@ -61,9 +61,23 @@
   {
    "id": "042-year-536-worst-year",
    "title": "ปี 536 ปีที่แย่ที่สุด?",
-   "cat": "เหตุการณ์เปลี่ยนโลก",
+   "cat": "",
    "date": "2026-12-16",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/042-year-536-worst-year/042-year-536-worst-year.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.science.org/content/article/why-536-was-worst-year-be-alive",
+    "https://www.science.org/doi/10.1126/science.362.6416.733",
+    "https://history.fas.harvard.edu/sites/g/files/omnuum4421/files/gibbons_a_2018_science_mag_re_ad536.pdf",
+    "https://en.wikipedia.org/wiki/Volcanic_winter_of_536"
+   ]
+  },
+  {
+   "id": "042-year-536-dark-sky",
+   "title": "ปี 536 ปีที่แย่ที่สุด?",
+   "cat": "เหตุการณ์เปลี่ยนโลก",
+   "date": "2026-12-16",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/042-year-536-dark-sky/042-year-536-dark-sky.mp4",
    "drafted": false,
    "sources": [
     "https://www.science.org/content/article/why-536-was-worst-year-be-alive",
