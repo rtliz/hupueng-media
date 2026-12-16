@@ -1,0 +1,48 @@
+{
+  "id": "044-why-60-minutes-hour",
+  "series": "midday",
+  "title": "ทำไม 1 ชั่วโมงมี 60 นาที?",
+  "sources": [
+    "https://www.scientificamerican.com/article/experts-time-division-days-hours-minutes/",
+    "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=50491",
+    "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+    "https://www.livescience.com/44964-why-60-minutes-in-an-hour.html"
+  ],
+  "scenes": [
+    {
+      "text": "ทำไมหนึ่งชั่วโมงมี 60 นาที|ทำไมไม่ใช่ 100|ให้นับง่ายๆ?",
+      "video": "clock ticking",
+      "image": "an old round wall clock face with no numbers or text, close up"
+    },
+    {
+      "text": "ต้นเรื่องคือชาวสุเมเรียน|ราว 2,000 ปีก่อน ค.ศ.|พวกเขานับเลขฐาน 60",
+      "image": "an ancient Sumerian scribe pressing marks into a wet clay tablet"
+    },
+    {
+      "text": "เลข 60 หารลงตัวได้หลายตัว|เช่น 2 3 4 5 6 10 12|จึงแบ่งเศษส่วนสะดวก",
+      "image": "a round pie cut into equal slices on a wooden table"
+    },
+    {
+      "text": "ชาวบาบิลอนรับมาใช้ต่อ|คำนวณทางดาราศาสตร์|ส่วนเหตุที่เลือก 60 ไม่แน่ชัด",
+      "video": "night sky stars",
+      "image": "an ancient Babylonian astronomer on a stepped tower looking at the night sky"
+    },
+    {
+      "text": "ส่วน 24 ชั่วโมงมาจากอียิปต์|แบ่งกลางวัน 12 ส่วน|กลางคืนอีก 12 ส่วน",
+      "video": "sundial",
+      "image": "an ancient Egyptian stone sundial in bright desert sunlight"
+    },
+    {
+      "text": "ราว 147-127 ปีก่อน ค.ศ.|ฮิปปาร์คัสนักดาราศาสตร์กรีก|เสนอแบ่งวัน 24 ชั่วโมงเท่ากัน",
+      "image": "an ancient Greek astronomer with a bronze astrolabe-like instrument on a stone terrace"
+    },
+    {
+      "text": "คนทั่วไปเริ่มใช้นาทีจริงๆ|เมื่อมีนาฬิกาบอกนาที|ราวปลายศตวรรษที่ 16|กดติดตาม หูผึ่ง ไว้นะ",
+      "video": "clock gears mechanism",
+      "image": "an old brass mechanical clock with visible gears"
+    }
+  ],
+  "youtube_title": "ทำไม 1 ชั่วโมงมี 60 นาที? ที่มาจากบาบิลอน ⏰📜 #shorts",
+  "caption": "60 นาที 24 ชั่วโมง มาจากสองอารยธรรมที่ต่างกัน ใครเป็นคนคิดกันแน่?\n\nข้อมูลอ้างอิงจาก NIST และ Scientific American · วิดีโอบางส่วนจาก Pixabay · ภาพบางส่วนสร้างด้วย AI\n#หูผึ่ง #หูผึ่งที่มา #ชั่วโมง #ความรู้รอบตัว #ที่มาของสิ่งต่างๆ #shorts",
+  "retry": 1
+}
