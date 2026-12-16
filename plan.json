@@ -1,7 +1,21 @@
 {
- "updatedAt": "2026-12-16T20:44+07:00",
+ "updatedAt": "2026-12-16T20:52+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "046-giants-causeway",
+   "title": "เสาหินหกเหลี่ยม ใครสร้าง?",
+   "cat": "",
+   "date": "2026-12-16",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/046-giants-causeway/046-giants-causeway.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.bgs.ac.uk/discovering-geology/maps-and-resources/office-geology/the-giants-causeway-and-causeway-coast/",
+    "https://unesco.org.uk/our-sites/world-heritage-sites/giants-causeway-and-causeway-coast",
+    "https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway/history-of-giants-causeway",
+    "https://www.nationaltrust.org.uk/services/media/giants-causeway-damaged-by-coins"
+   ]
+  },
   {
    "id": "045-pompeii-thermopolium",
    "title": "ฟาสต์ฟู้ดยุคโรมันขายอะไร?",
