@@ -1,7 +1,49 @@
 {
- "updatedAt": "2026-12-15T20:55+07:00",
+ "updatedAt": "2026-12-16T20:26+07:00",
  "postTime": "18:00",
  "episodes": [
+  {
+   "id": "044-why-60-minutes-hour",
+   "title": "ทำไม 1 ชั่วโมงมี 60 นาที?",
+   "cat": "",
+   "date": "2026-12-16",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/044-why-60-minutes-hour/044-why-60-minutes-hour.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.scientificamerican.com/article/experts-time-division-days-hours-minutes/",
+    "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=50491",
+    "https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs",
+    "https://www.livescience.com/44964-why-60-minutes-in-an-hour.html"
+   ]
+  },
+  {
+   "id": "043-blue-whale-biggest-animal",
+   "title": "วาฬสีน้ำเงินใหญ่แค่ไหน?",
+   "cat": "",
+   "date": "2026-12-16",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/043-blue-whale-biggest-animal/043-blue-whale-biggest-animal.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.fisheries.noaa.gov/species/blue-whale",
+    "https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale",
+    "https://www.pmel.noaa.gov/acoustics/whales/whale-biology-blue.html",
+    "https://ocean.si.edu/ocean-life/marine-mammals/what-largest-whale-cetacea-size-comparison-chart"
+   ]
+  },
+  {
+   "id": "042-year-536-worst-year",
+   "title": "ปี 536 ปีที่แย่ที่สุด?",
+   "cat": "เหตุการณ์เปลี่ยนโลก",
+   "date": "2026-12-16",
+   "video": "https://github.com/rtliz/hupueng-media/releases/download/042-year-536-worst-year/042-year-536-worst-year.mp4",
+   "drafted": false,
+   "sources": [
+    "https://www.science.org/content/article/why-536-was-worst-year-be-alive",
+    "https://www.science.org/doi/10.1126/science.362.6416.733",
+    "https://history.fas.harvard.edu/sites/g/files/omnuum4421/files/gibbons_a_2018_science_mag_re_ad536.pdf",
+    "https://en.wikipedia.org/wiki/Volcanic_winter_of_536"
+   ]
+  },
   {
    "id": "041-darvaza-gates-of-hell",
    "title": "ประตูนรกกลางทะเลทราย",
@@ -558,12 +600,6 @@
   }
  ],
  "upcoming": [
-  {
-   "n": 28,
-   "cat": "เหตุการณ์เปลี่ยนโลก",
-   "topic": "ปี ค.ศ. 536 ปีที่แย่ที่สุดในการมีชีวิต",
-   "date": "2026-12-16"
-  },
   {
    "n": 29,
    "cat": "อารยธรรมโบราณ",
