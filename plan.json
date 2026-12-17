@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T16:53+07:00",
+ "updatedAt": "2026-12-18T04:06+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -209,8 +209,8 @@
    "title": "ถ้ำลาสโกซ์ พบได้ยังไง?",
    "series": "history",
    "p": {
-    "yt": "scheduled",
-    "fb": "scheduled"
+    "yt": "posted",
+    "fb": "posted"
    }
   },
   {
@@ -220,7 +220,7 @@
    "title": "กล้วยคือเบอร์รี่แท้!",
    "series": "knowledge",
    "p": {
-    "fb": "scheduled"
+    "fb": "posted"
    }
   },
   {
@@ -230,7 +230,7 @@
    "title": "กำแพงจีนเห็นจากอวกาศ?",
    "series": "knowledge",
    "p": {
-    "yt": "scheduled"
+    "yt": "posted"
    }
   },
   {
@@ -240,7 +240,7 @@
    "title": "ทำไมนกคือไดโนเสาร์?",
    "series": "history",
    "p": {
-    "yt": "queued"
+    "yt": "scheduled"
    }
   },
   {
