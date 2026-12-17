@@ -1,6 +1,583 @@
 {
- "updatedAt": "2026-12-17T12:31+07:00",
+ "updatedAt": "2026-12-17T16:42+07:00",
  "postTime": "18:00",
+ "calendar": [
+  {
+   "date": "2026-12-05",
+   "time": "06:24",
+   "id": "001-dino-extinction",
+   "title": "ไดโนเสาร์สูญพันธุ์เพราะอะไร?",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "time": "18:00",
+   "id": "002-mammoth-extinction",
+   "title": "แมมมอธหายไปได้ยังไง?",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "time": "18:00",
+   "id": "003-giant-carboniferous-insects",
+   "title": "แมลงยักษ์ปีกกว้าง 70 ซม.",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "time": "18:00",
+   "id": "004-megalodon-extinction",
+   "title": "เมกาโลดอนหายไปไหน?",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "time": "18:00",
+   "id": "005-first-life-on-earth",
+   "title": "สิ่งมีชีวิตแรกมาจากไหน?",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "time": "18:00",
+   "id": "006-ice-age-cause",
+   "title": "ยุคน้ำแข็งเกิดขึ้นได้ยังไง?",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "time": "12:00",
+   "id": "023-pink-lake-hillier",
+   "title": "ทะเลสาบสีชมพูเกิดจากอะไร?",
+   "series": "midday",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "time": "18:00",
+   "id": "007-birds-are-dinosaurs",
+   "title": "ทำไมนกคือไดโนเสาร์?",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "time": "12:00",
+   "id": "026-qwerty-keyboard-origin",
+   "title": "ทำไมคีย์บอร์ดเรียง QWERTY?",
+   "series": "midday",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "time": "18:00",
+   "id": "008-great-dying",
+   "title": "มหาวิบัติ 252 ล้านปีก่อน?",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "12:00",
+   "id": "029-derinkuyu-underground-city",
+   "title": "เมืองใต้ดินซ่อนคนเป็นหมื่น",
+   "series": "midday",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "time": "18:00",
+   "id": "009-first-land-animal",
+   "title": "ใครขึ้นบกเป็นตัวแรก?",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "time": "18:00",
+   "id": "010-phuwiangosaurus",
+   "title": "ไดโนเสาร์ยักษ์แห่งภูเวียง",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "time": "21:00",
+   "id": "025-sunlight-eight-minutes",
+   "title": "แสงแดดเดินทางมากี่นาที?",
+   "series": "knowledge",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "time": "12:02",
+   "id": "033-salar-de-uyuni",
+   "title": "ทะเลเกลือกลายเป็นกระจก",
+   "series": "midday",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "time": "18:00",
+   "id": "011-neanderthal-disappearance",
+   "title": "นีแอนเดอร์ทัลหายไปไหน?",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "time": "21:00",
+   "id": "022-lightning-hotter-than-sun",
+   "title": "สายฟ้าร้อนกว่าดวงอาทิตย์?",
+   "series": "knowledge",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "time": "18:00",
+   "id": "012-first-use-of-fire",
+   "title": "คนใช้ไฟครั้งแรกเมื่อไหร่?",
+   "series": "history",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "time": "21:00",
+   "id": "028-goldfish-memory",
+   "title": "ปลาทองจำได้ 3 วินาทีจริงไหม?",
+   "series": "knowledge",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "time": "21:00",
+   "id": "035-octopus-three-hearts",
+   "title": "หมึกยักษ์มี 3 หัวใจจริงไหม?",
+   "series": "knowledge",
+   "p": {
+    "fb": "posted"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:00",
+   "id": "013-lascaux-cave",
+   "title": "ถ้ำลาสโกซ์ พบได้ยังไง?",
+   "series": "history",
+   "p": {
+    "yt": "scheduled",
+    "fb": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "time": "21:00",
+   "id": "032-banana-berry-strawberry",
+   "title": "กล้วยคือเบอร์รี่แท้!",
+   "series": "knowledge",
+   "p": {
+    "fb": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "time": "21:00",
+   "id": "039-great-wall-from-space",
+   "title": "กำแพงจีนเห็นจากอวกาศ?",
+   "series": "knowledge",
+   "p": {
+    "yt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "time": "12:00",
+   "id": "007-birds-are-dinosaurs",
+   "title": "ทำไมนกคือไดโนเสาร์?",
+   "series": "history",
+   "p": {
+    "yt": "queued"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "time": "15:00",
+   "id": "011-neanderthal-disappearance",
+   "title": "นีแอนเดอร์ทัลหายไปไหน?",
+   "series": "history",
+   "p": {
+    "yt": "queued"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "time": "15:00",
+   "id": "038-why-sky-is-blue",
+   "title": "ทำไมท้องฟ้าเป็นสีฟ้า?",
+   "series": "knowledge",
+   "p": {
+    "fb": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "time": "18:00",
+   "id": "014-giant-ground-sloth",
+   "title": "สลอธยักษ์ใหญ่เท่าช้าง!",
+   "series": "history",
+   "p": {
+    "yt": "queued",
+    "fb": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "time": "21:00",
+   "id": "012-first-use-of-fire",
+   "title": "คนใช้ไฟครั้งแรกเมื่อไหร่?",
+   "series": "history",
+   "p": {
+    "yt": "queued"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "time": "21:00",
+   "id": "039-great-wall-from-space",
+   "title": "กำแพงจีนเห็นจากอวกาศ?",
+   "series": "knowledge",
+   "p": {
+    "fb": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "time": "12:00",
+   "id": "028-goldfish-memory",
+   "title": "ปลาทองจำได้ 3 วินาทีจริงไหม?",
+   "series": "knowledge",
+   "p": {
+    "yt": "queued"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "time": "15:00",
+   "id": "029-derinkuyu-underground-city",
+   "title": "เมืองใต้ดินซ่อนคนเป็นหมื่น",
+   "series": "midday",
+   "p": {
+    "yt": "queued"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "time": "18:00",
+   "id": "015-pangaea",
+   "title": "โลกเคยมีแผ่นดินผืนเดียว?",
+   "series": "history",
+   "p": {
+    "yt": "queued",
+    "fb": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "time": "21:00",
+   "id": "032-banana-berry-strawberry",
+   "title": "กล้วยคือเบอร์รี่แท้!",
+   "series": "knowledge",
+   "p": {
+    "yt": "queued"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "12:00",
+   "id": "033-salar-de-uyuni",
+   "title": "ทะเลเกลือกลายเป็นกระจก",
+   "series": "midday",
+   "p": {
+    "yt": "queued"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "15:00",
+   "id": "035-octopus-three-hearts",
+   "title": "หมึกยักษ์มี 3 หัวใจจริงไหม?",
+   "series": "knowledge",
+   "p": {
+    "yt": "queued"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "18:00",
+   "id": "016-pyramid-construction",
+   "title": "พีระมิดอียิปต์สร้างยังไง?",
+   "series": "history",
+   "p": {
+    "yt": "queued",
+    "fb": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "time": "21:00",
+   "id": "038-why-sky-is-blue",
+   "title": "ทำไมท้องฟ้าเป็นสีฟ้า?",
+   "series": "knowledge",
+   "p": {
+    "yt": "queued"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "time": "18:00",
+   "id": "017-pompeii-vesuvius",
+   "title": "ปอมเปอีถูกฝังได้ยังไง?",
+   "series": "history",
+   "p": {
+    "fb": "scheduled",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "time": "18:00",
+   "id": "018-egyptian-mummies",
+   "title": "มัมมี่อียิปต์ทำยังไง?",
+   "series": "history",
+   "p": {
+    "fb": "scheduled",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "time": "18:00",
+   "id": "019-cleopatra-pyramids-moon",
+   "title": "คลีโอพัตราใกล้ยุคเราจริงไหม?",
+   "series": "history",
+   "p": {
+    "fb": "scheduled",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "time": "12:00",
+   "id": "spy001-golden-bell",
+   "title": "ใครขโมยกระดิ่งทอง?",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "time": "12:00",
+   "id": "spy002-black-whiskers",
+   "title": "เฉลย! ใครขโมยกระดิ่งทอง",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "time": "12:00",
+   "id": "spy003-rainforest-chameleon",
+   "title": "แมวสายลับในฝูงกิ้งก่า! ตัวไหนปลอม?",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "time": "12:00",
+   "id": "spy004-arctic-polar-bear",
+   "title": "หมีขาวตัวไหนเป็นแมวปลอม?",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-11",
+   "time": "12:00",
+   "id": "spy005-savanna-zebra",
+   "title": "ม้าลายลายซ้ำกัน  แมวปลอมตัว!",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-12",
+   "time": "12:00",
+   "id": "spy006-pink-flamingo",
+   "title": "ฟลามิงโกตัวนี้ชมพูเพราะย้อมสี!",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-13",
+   "time": "12:00",
+   "id": "spy007-snow-leopard",
+   "title": "เสือดาวหิมะหางกุด  แมวปลอม!",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-14",
+   "time": "12:00",
+   "id": "spy008-ocean-shark",
+   "title": "ฉลามตัวไหนเป็นแมวปลอม?",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-15",
+   "time": "12:00",
+   "id": "spy009-penguin-musk-ox",
+   "title": "แมวปลอมตัวในวงวัวมัสก์!",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-16",
+   "time": "12:00",
+   "id": "spy010-night-owl",
+   "title": "นกฮูกตัวไหนหมุนคอไม่ได้?",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-17",
+   "time": "12:00",
+   "id": "spy011-king-black-whiskers",
+   "title": "ราชาหนวดดำหนีเข้าโลกในตำนาน!",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-18",
+   "time": "12:00",
+   "id": "spy012-legend-griffin",
+   "title": "กริฟฟินมาจากฟอสซิลไดโนเสาร์?",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-19",
+   "time": "12:00",
+   "id": "spy013-legend-sea",
+   "title": "ม้าน้ำตัวผู้ตั้งท้อง! แมวปลอมเลยโป๊ะ",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  },
+  {
+   "date": "2027-01-20",
+   "time": "12:00",
+   "id": "spy014-legend-final",
+   "title": "ตอนจบ! จับราชาหนวดดำ  ภารกิจแมวสายลับ",
+   "series": "spy",
+   "p": {
+    "yt": "planned",
+    "tt": "planned",
+    "fb": "planned"
+   }
+  }
+ ],
  "episodes": [
   {
    "id": "spy003-rainforest-chameleon",
@@ -8,7 +585,7 @@
    "cat": "",
    "date": "2026-12-17",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy003-rainforest-chameleon/spy003-rainforest-chameleon.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
@@ -17,7 +594,7 @@
    "cat": "",
    "date": "2026-12-17",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy002-black-whiskers/spy002-black-whiskers.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
@@ -26,7 +603,7 @@
    "cat": "",
    "date": "2026-12-17",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy001-golden-bell/spy001-golden-bell.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
