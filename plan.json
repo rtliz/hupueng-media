@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T07:54+07:00",
+ "updatedAt": "2026-12-18T08:09+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -250,7 +250,7 @@
    "title": "นีแอนเดอร์ทัลหายไปไหน?",
    "series": "history",
    "p": {
-    "yt": "queued"
+    "yt": "scheduled"
    }
   },
   {
@@ -270,7 +270,7 @@
    "title": "สลอธยักษ์ใหญ่เท่าช้าง!",
    "series": "history",
    "p": {
-    "yt": "queued",
+    "yt": "scheduled",
     "fb": "scheduled"
    }
   },
@@ -281,7 +281,7 @@
    "title": "คนใช้ไฟครั้งแรกเมื่อไหร่?",
    "series": "history",
    "p": {
-    "yt": "queued"
+    "yt": "scheduled"
    }
   },
   {
