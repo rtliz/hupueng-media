@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:12+07:00",
+ "updatedAt": "2026-12-18T10:32+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -336,6 +336,16 @@
    }
   },
   {
+   "date": "2026-12-19",
+   "time": "21:00",
+   "id": "040-ten-percent-brain-myth",
+   "title": "ใช้สมองแค่ 10% จริงไหม?",
+   "series": "knowledge",
+   "p": {
+    "fb": "queued"
+   }
+  },
+  {
    "date": "2026-12-20",
    "time": "12:00",
    "id": "033-salar-de-uyuni",
@@ -378,6 +388,17 @@
   },
   {
    "date": "2026-12-21",
+   "time": "12:00",
+   "id": "020-mongkut-elephants-lincoln",
+   "title": "ร.4 ส่งช้างให้ลินคอล์น?",
+   "series": "history",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-21",
    "time": "18:00",
    "id": "017-pompeii-vesuvius",
    "title": "ปอมเปอีถูกฝังได้ยังไง?",
@@ -416,9 +437,9 @@
    "title": "ใครขโมยกระดิ่งทอง?",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -428,9 +449,9 @@
    "title": "เฉลย! ใครขโมยกระดิ่งทอง",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -440,9 +461,9 @@
    "title": "แมวสายลับในฝูงกิ้งก่า! ตัวไหนปลอม?",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -452,9 +473,9 @@
    "title": "หมีขาวตัวไหนเป็นแมวปลอม?",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -585,7 +606,7 @@
    "cat": "",
    "date": "2026-12-18",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy004-arctic-polar-bear/spy004-arctic-polar-bear.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
