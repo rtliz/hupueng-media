@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:20+07:00",
+ "updatedAt": "2026-12-20T03:11+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -321,8 +321,8 @@
    "title": "โลกเคยมีแผ่นดินผืนเดียว?",
    "series": "history",
    "p": {
-    "yt": "scheduled",
-    "fb": "scheduled"
+    "yt": "posted",
+    "fb": "posted"
    }
   },
   {
@@ -332,7 +332,7 @@
    "title": "กล้วยคือเบอร์รี่แท้!",
    "series": "knowledge",
    "p": {
-    "yt": "scheduled"
+    "yt": "posted"
    }
   },
   {
@@ -342,7 +342,7 @@
    "title": "ใช้สมองแค่ 10% จริงไหม?",
    "series": "knowledge",
    "p": {
-    "fb": "scheduled"
+    "fb": "posted"
    }
   },
   {
@@ -352,7 +352,7 @@
    "title": "ทะเลเกลือกลายเป็นกระจก",
    "series": "midday",
    "p": {
-    "yt": "queued"
+    "yt": "scheduled"
    }
   },
   {
