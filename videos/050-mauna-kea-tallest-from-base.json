@@ -1,0 +1,52 @@
+{
+  "id": "050-mauna-kea-tallest-from-base",
+  "series": "knowledge",
+  "title": "ภูเขาสูงสุดวัดจากฐานคือ?",
+  "sources": [
+    "https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes",
+    "https://www.guinnessworldrecords.com/world-records/tallest-mountain",
+    "https://files.hawaii.gov/dbedt/economic/databook/2024-individual/05/051324.pdf",
+    "https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres"
+  ],
+  "experiment": [
+    "E1"
+  ],
+  "scenes": [
+    {
+      "text": "ภูเขาที่สูงที่สุดวัดจากฐาน|ไม่ใช่เอเวอเรสต์|แต่คือ เมานาเคอา!",
+      "video": "Mauna Kea",
+      "image": "a tall volcanic mountain on a tropical island rising above clouds at sunrise"
+    },
+    {
+      "text": "วัดจากฐานใต้ทะเลถึงยอด|เมานาเคอาสูงราว 10,200 เมตร|มากกว่า 10 กิโลเมตร",
+      "video": "ocean deep blue",
+      "image": "a huge dark mountain rising from deep blue ocean water, cross-section style illustration without text"
+    },
+    {
+      "text": "เอเวอเรสต์สูงราว 8,849 เมตร|วัดจากระดับน้ำทะเล|ตามที่เนปาลและจีนประกาศปี 2020",
+      "video": "Mount Everest",
+      "image": "Mount Everest summit with snow and clear blue sky"
+    },
+    {
+      "text": "เมานาเคอาอยู่บนเกาะฮาวาย|เป็นภูเขาไฟขนาดยักษ์|ที่โผล่พ้นน้ำเพียงบางส่วน",
+      "video": "Hawaii volcano",
+      "image": "a broad gently sloping volcano on an island surrounded by ocean seen from the air"
+    },
+    {
+      "text": "ส่วนเหนือน้ำสูงราว 4,200 เมตร|ส่วนที่เหลือราว 6,000 เมตร|อยู่ใต้ทะเล",
+      "image": "a mountain island cut in half showing the part above water and the longer part below the ocean surface, no text"
+    },
+    {
+      "text": "เอเวอเรสต์ยังสูงที่สุด|ถ้านับจากระดับน้ำทะเล|เพราะเริ่มวัดจากจุดต่างกัน",
+      "video": "mountain peak clouds",
+      "image": "a snowy mountain ridge above clouds in bright daylight"
+    },
+    {
+      "text": "ถ้าวางเมานาเคอาบนพื้นดิน|ยอดจะสูงกว่าเอเวอเรสต์|มากกว่า 1,000 เมตร|กดติดตาม หูผึ่ง ไว้นะ",
+      "video": "sunrise mountain",
+      "image": "two mountains side by side, one noticeably taller, under a golden sunrise sky"
+    }
+  ],
+  "youtube_title": "ภูเขาสูงสุดวัดจากฐาน ไม่ใช่เอเวอเรสต์! 🌋 #shorts",
+  "caption": "เอเวอเรสต์ไม่ใช่ภูเขาที่สูงที่สุดในทุกวิธีวัด มาดูว่าเมานาเคอาสูงแค่ไหน\n\nข้อมูลอ้างอิงจาก USGS, Guinness World Records และสถิติรัฐฮาวาย · วิดีโอบางส่วนจาก Pixabay · ภาพบางส่วนสร้างด้วย AI\n#หูผึ่ง #หูผึ่งความรู้ #ภูเขา #ความรู้รอบตัว #รู้หรือไม่ #shorts"
+}

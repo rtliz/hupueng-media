@@ -1,0 +1,46 @@
+{
+  "id": "049-napoleon-not-short",
+  "series": "history",
+  "title": "นโปเลียนเตี้ยจริงหรือ?",
+  "sources": [
+    "https://www.napoleon.org/histoire-des-2-empires/articles/la-taille-de-napoleon",
+    "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history",
+    "https://www.history.com/news/napoleon-complex-short",
+    "https://history.howstuffworks.com/history-vs-myth/napoleon-short.htm"
+  ],
+  "experiment": [
+    "E1"
+  ],
+  "scenes": [
+    {
+      "text": "นโปเลียนสูงราว 168 ซม.|ไม่ได้เตี้ยอย่างที่คนเชื่อ|แล้วทำไมถึงเข้าใจผิด?",
+      "image": "a man in a grey military coat and black bicorne hat standing on a hill seen from behind, 19th century painting style"
+    },
+    {
+      "text": "ต้นเหตุคือหน่วยวัด|ที่ใช้คนละระบบกัน|และตัวเลขที่ถูกเผยแพร่ผิดๆ",
+      "image": "an old measuring rod and a tailor's tape lying on a wooden table beside a sheet of old paper, no text"
+    },
+    {
+      "text": "หลังนโปเลียนเสียชีวิตปี 1821|ผลชันสูตรบันทึกว่า 5 ฟุต 2 นิ้ว|แต่เป็นหน่วยของฝรั่งเศส",
+      "image": "a candlelit room in 1821 with a long wooden table and a covered shape on it, solemn atmosphere, no people visible"
+    },
+    {
+      "text": "นิ้วของฝรั่งเศสสมัยนั้น|ยาวราว 2.7 ซม.|ยาวกว่านิ้วอังกฤษที่ 2.54 ซม.",
+      "image": "two rulers of slightly different lengths side by side on a table, close view, no numbers or text"
+    },
+    {
+      "text": "พอแปลงหน่วยให้ถูกต้อง|ก็ได้ราว 168 ซม.|ใกล้เคียงชายฝรั่งเศสสมัยนั้น",
+      "image": "a group of French men in early 19th century coats standing in a village square, all of average height"
+    },
+    {
+      "text": "แต่ตัวเลข 5 ฟุต 2 นิ้ว|ถูกเผยแพร่ไปทั่วอังกฤษ|ภาพคนตัวเล็กจึงติดตาคนทั่วโลก",
+      "image": "a printing press and old newspapers stacked on a table in an 1800s print shop, no readable text"
+    },
+    {
+      "text": "แม้แต่คำว่า ปมนโปเลียน|ที่เรียกคนตัวเตี้ยก้าวร้าว|ก็ตั้งชื่อตามความเชื่อนี้|กดติดตาม หูผึ่ง ไว้นะ",
+      "image": "a small boy in a toy bicorne hat standing proudly on a wooden crate in a sunny garden"
+    }
+  ],
+  "youtube_title": "นโปเลียนไม่ได้เตี้ย! ความจริงเรื่องส่วนสูง 👑 #shorts",
+  "caption": "เขาสูงราว 168 ซม. ไม่ใช่ 5 ฟุต 2 นิ้วแบบที่คนเข้าใจ ความเชื่อนี้เริ่มจากหน่วยวัดที่ไม่เหมือนกัน\n\nภาพประกอบสร้างด้วย AI · ข้อมูลอ้างอิงจาก Fondation Napoléon, National Geographic และ History.com\n#หูผึ่ง #หูผึ่งประวัติศาสตร์ #นโปเลียน #ประวัติศาสตร์ #ความรู้รอบตัว #shorts"
+}
