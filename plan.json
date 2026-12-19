@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:07+07:00",
+ "updatedAt": "2026-12-19T10:33+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -410,12 +410,34 @@
   },
   {
    "date": "2026-12-22",
+   "time": "12:00",
+   "id": "021-sharks-older-than-trees",
+   "title": "ฉลามเก่ากว่าต้นไม้จริงไหม?",
+   "series": "history",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-22",
    "time": "18:00",
    "id": "018-egyptian-mummies",
    "title": "มัมมี่อียิปต์ทำยังไง?",
    "series": "history",
    "p": {
     "fb": "scheduled",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "time": "12:00",
+   "id": "024-deir-el-medina-absences",
+   "title": "ช่างสุสานขาดงานเพราะอะไร?",
+   "series": "history",
+   "p": {
+    "fb": "queued",
     "tt": "scheduled"
    }
   },
@@ -509,9 +531,9 @@
    "title": "ม้าลายลายซ้ำกัน  แมวปลอมตัว!",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -630,7 +652,7 @@
    "cat": "",
    "date": "2026-12-19",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy005-savanna-zebra/spy005-savanna-zebra.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
