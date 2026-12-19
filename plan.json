@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:17+07:00",
+ "updatedAt": "2026-12-19T15:20+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -721,7 +721,7 @@
    "cat": "",
    "date": "2026-12-19",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/050-mauna-kea-tallest-from-base/050-mauna-kea-tallest-from-base.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes",
     "https://www.guinnessworldrecords.com/world-records/tallest-mountain",
@@ -735,7 +735,7 @@
    "cat": "เรื่องแปลกในอดีต",
    "date": "2026-12-19",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/049-napoleon-not-short/049-napoleon-not-short.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.napoleon.org/histoire-des-2-empires/articles/la-taille-de-napoleon",
     "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history",
