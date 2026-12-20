@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T07:51+07:00",
+ "updatedAt": "2026-12-20T07:52+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -393,8 +393,19 @@
    "title": "ร.4 ส่งช้างให้ลินคอล์น?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "time": "15:00",
+   "id": "040-ten-percent-brain-myth",
+   "title": "ใช้สมองแค่ 10% จริงไหม?",
+   "series": "knowledge",
+   "p": {
+    "yt": "queued"
    }
   },
   {
@@ -404,6 +415,7 @@
    "title": "ปอมเปอีถูกฝังได้ยังไง?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
