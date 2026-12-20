@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T10:07+07:00",
+ "updatedAt": "2026-12-20T10:33+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -387,6 +387,16 @@
    }
   },
   {
+   "date": "2026-12-20",
+   "time": "21:00",
+   "id": "050-mauna-kea-tallest-from-base",
+   "title": "ภูเขาสูงสุดวัดจากฐานคือ?",
+   "series": "knowledge",
+   "p": {
+    "fb": "queued"
+   }
+  },
+  {
    "date": "2026-12-21",
    "time": "12:00",
    "id": "020-mongkut-elephants-lincoln",
@@ -461,6 +471,17 @@
    "series": "history",
    "p": {
     "fb": "scheduled",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "time": "12:00",
+   "id": "027-zhang-heng-seismoscope",
+   "title": "เครื่องจับแผ่นดินไหวโบราณ",
+   "series": "history",
+   "p": {
+    "fb": "queued",
     "tt": "scheduled"
    }
   },
@@ -555,9 +576,9 @@
    "title": "ฟลามิงโกตัวนี้ชมพูเพราะย้อมสี!",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -688,7 +709,7 @@
    "cat": "",
    "date": "2026-12-20",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy006-pink-flamingo/spy006-pink-flamingo.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
