@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T15:42+07:00",
+ "updatedAt": "2026-12-21T15:45+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -830,7 +830,7 @@
    "cat": "",
    "date": "2026-12-21",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/054-cats-cannot-taste-sweet/054-cats-cannot-taste-sweet.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC1183522/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC2063449/",
@@ -844,7 +844,7 @@
    "cat": "เหตุการณ์เปลี่ยนโลก",
    "date": "2026-12-21",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/053-carrington-solar-storm-1859/053-carrington-solar-storm-1859.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://en.wikipedia.org/wiki/Carrington_Event",
     "https://arxiv.org/pdf/1811.02786",
