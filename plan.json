@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T03:31+07:00",
+ "updatedAt": "2026-12-21T07:47+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -437,8 +437,19 @@
    "title": "ฉลามเก่ากว่าต้นไม้จริงไหม?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "time": "15:00",
+   "id": "050-mauna-kea-tallest-from-base",
+   "title": "ภูเขาสูงสุดวัดจากฐานคือ?",
+   "series": "knowledge",
+   "p": {
+    "yt": "queued"
    }
   },
   {
@@ -448,6 +459,7 @@
    "title": "มัมมี่อียิปต์ทำยังไง?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
