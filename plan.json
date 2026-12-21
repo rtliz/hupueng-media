@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T16:32+07:00",
+ "updatedAt": "2026-12-21T16:33+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -471,6 +471,7 @@
    "title": "ช่างสุสานขาดงานเพราะอะไร?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
@@ -482,6 +483,7 @@
    "title": "คลีโอพัตราใกล้ยุคเราจริงไหม?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
@@ -493,6 +495,7 @@
    "title": "เครื่องจับแผ่นดินไหวโบราณ",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
@@ -504,6 +507,7 @@
    "title": "ไวกิ้งใส่หมวกมีเขาจริงไหม?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
@@ -743,6 +747,7 @@
    "title": "ใครเป็นคนคิดเลข 0?",
    "series": "midday",
    "p": {
+    "yt": "queued",
     "fb": "queued",
     "tt": "scheduled"
    }
