@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:30+07:00",
+ "updatedAt": "2026-12-22T07:49+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -462,6 +462,16 @@
     "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "time": "21:00",
+   "id": "054-cats-cannot-taste-sweet",
+   "title": "แมวรับรสหวานไม่ได้จริงไหม?",
+   "series": "knowledge",
+   "p": {
+    "yt": "queued"
    }
   },
   {
