@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:17+07:00",
+ "updatedAt": "2026-12-22T15:18+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -890,7 +890,7 @@
    "cat": "",
    "date": "2026-12-22",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/056-venus-day-longer-than-year/056-venus-day-longer-than-year.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://science.nasa.gov/venus/venus-facts/",
     "https://spaceplace.nasa.gov/all-about-venus/en/",
@@ -904,7 +904,7 @@
    "cat": "เรื่องแปลกในอดีต",
    "date": "2026-12-22",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/055-roman-urine-tax/055-roman-urine-tax.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.nationalgeographic.com/news/2016/04/160414-history-bad-taxes-tax-day/",
     "https://www.worldhistory.org/article/46/the-fullers-of-ancient-rome/",
