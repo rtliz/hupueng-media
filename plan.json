@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:18+07:00",
+ "updatedAt": "2026-12-23T04:52+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -459,9 +459,9 @@
    "title": "มัมมี่อียิปต์ทำยังไง?",
    "series": "history",
    "p": {
-    "yt": "scheduled",
-    "fb": "scheduled",
-    "tt": "scheduled"
+    "yt": "posted",
+    "fb": "posted",
+    "tt": "posted"
    }
   },
   {
@@ -471,9 +471,9 @@
    "title": "แมวรับรสหวานไม่ได้จริงไหม?",
    "series": "knowledge",
    "p": {
-    "yt": "scheduled",
-    "fb": "scheduled",
-    "tt": "scheduled"
+    "yt": "posted",
+    "fb": "posted",
+    "tt": "posted"
    }
   },
   {
