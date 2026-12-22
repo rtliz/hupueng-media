@@ -1,0 +1,47 @@
+{
+  "id": "056-venus-day-longer-than-year",
+  "series": "knowledge",
+  "experiment": [
+    "E1"
+  ],
+  "title": "วันบนดาวศุกร์ ยาวกว่าปี?",
+  "sources": [
+    "https://science.nasa.gov/venus/venus-facts/",
+    "https://spaceplace.nasa.gov/all-about-venus/en/",
+    "https://sci.esa.int/web/venus-express/-/34067-venus-vs-earth",
+    "https://www.nasa.gov/wp-content/uploads/2009/12/venus_lithograph.pdf",
+    "https://solarsystem.nasa.gov/planets/venus/overview/"
+  ],
+  "scenes": [
+    {
+      "text": "บนดาวศุกร์|1 วันยาวกว่า 1 ปี|เรื่องจริงเลยนะ",
+      "image": "the planet Venus glowing yellow-white with thick clouds against black space"
+    },
+    {
+      "text": "ดาวศุกร์โคจรรอบดวงอาทิตย์|ครบ 1 รอบ|ใช้เวลาราว 225 วันของโลก",
+      "image": "Venus orbiting along a curved path around the bright sun in space"
+    },
+    {
+      "text": "แต่มันหมุนรอบตัวเอง|ช้ามากๆ|ใช้เวลาราว 243 วันของโลก",
+      "image": "Venus slowly rotating with a faint arrow showing its spin, thick cloud swirls, in space"
+    },
+    {
+      "text": "โลกของเราหมุนครบรอบ|ใช้เวลาแค่ราว 24 ชั่วโมง|แต่ดาวศุกร์ช้ากว่านั้นมาก|จนวันยาวกว่าปี",
+      "image": "Venus and a tiny Earth side by side in space for comparison"
+    },
+    {
+      "text": "ดาวศุกร์ยังหมุนกลับทิศ|ตรงข้ามกับโลก|ดวงอาทิตย์จึงดูเหมือน|ขึ้นทางทิศตะวันตก",
+      "image": "a rusty orange rocky landscape on Venus with a hazy glowing sun low on the western horizon"
+    },
+    {
+      "text": "แต่ถ้านับจากพระอาทิตย์ขึ้น|ถึงพระอาทิตย์ขึ้นอีกครั้ง|จะสั้นลง เหลือราว 117 วัน",
+      "image": "a hazy sun rising over a barren volcanic plain under orange sky"
+    },
+    {
+      "text": "พื้นผิวดาวศุกร์ร้อนราว 465 องศา|ร้อนจนตะกั่วละลายได้|กดติดตาม หูผึ่ง ไว้นะ",
+      "image": "a glowing red-hot rocky volcanic surface under thick orange clouds"
+    }
+  ],
+  "youtube_title": "ทำไมวันบนดาวศุกร์ยาวกว่าปี? 🪐 #shorts",
+  "caption": "บนดาวศุกร์ 1 วันยาวกว่า 1 ปีจริงๆ เพราะมันหมุนช้ามากและหมุนกลับทิศ\n\nข้อมูลอ้างอิงจาก NASA และ ESA · ภาพสร้างด้วย AI\n#หูผึ่ง #หูผึ่งความรู้ #ดาวศุกร์ #ความรู้รอบตัว #รู้หรือไม่ #shorts"
+}
