@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T04:52+07:00",
+ "updatedAt": "2026-12-23T07:36+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -498,6 +498,16 @@
     "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "time": "21:00",
+   "id": "056-venus-day-longer-than-year",
+   "title": "วันบนดาวศุกร์ ยาวกว่าปี?",
+   "series": "knowledge",
+   "p": {
+    "yt": "queued"
    }
   },
   {
