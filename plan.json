@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T10:06+07:00",
+ "updatedAt": "2026-12-23T10:32+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -507,7 +507,9 @@
    "title": "วันบนดาวศุกร์ ยาวกว่าปี?",
    "series": "knowledge",
    "p": {
-    "yt": "scheduled"
+    "yt": "scheduled",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -531,6 +533,17 @@
    "p": {
     "yt": "queued",
     "fb": "scheduled",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "time": "12:00",
+   "id": "031-thum-mong-time-words",
+   "title": "ทำไมต้องทุ่มกับโมง?",
+   "series": "history",
+   "p": {
+    "fb": "queued",
     "tt": "scheduled"
    }
   },
@@ -673,9 +686,9 @@
    "title": "แมวปลอมตัวในวงวัวมัสก์!",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -828,7 +841,7 @@
    "cat": "",
    "date": "2026-12-23",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy009-penguin-musk-ox/spy009-penguin-musk-ox.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
