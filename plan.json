@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T15:18+07:00",
+ "updatedAt": "2026-12-24T15:19+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -978,7 +978,7 @@
    "cat": "",
    "date": "2026-12-24",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/060-elephants-cannot-jump/060-elephants-cannot-jump.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.colorado.edu/today/2003/04/01/can-elephants-really-run-yes-and-no-say-researchers",
     "https://www.nature.com/news/2007/070625/full/news070625-6.html",
@@ -992,7 +992,7 @@
    "cat": "สิ่งประดิษฐ์",
    "date": "2026-12-24",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/059-eraser-bread-crumbs/059-eraser-bread-crumbs.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.snopes.com/fact-check/bread-erase-pencil-marks/",
     "https://www.historyofinformation.com/detail.php?id=1291",
