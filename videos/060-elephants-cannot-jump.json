@@ -1,0 +1,52 @@
+{
+  "id": "060-elephants-cannot-jump",
+  "series": "knowledge",
+  "experiment": [
+    "E1"
+  ],
+  "title": "ช้างกระโดดไม่ได้จริงไหม?",
+  "sources": [
+    "https://www.colorado.edu/today/2003/04/01/can-elephants-really-run-yes-and-no-say-researchers",
+    "https://www.nature.com/news/2007/070625/full/news070625-6.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2705974",
+    "https://www.sciencedaily.com/releases/2003/04/030404071405.htm",
+    "https://rvc.ac.uk/Contents/Item/Display/196687",
+    "https://www.livescience.com/animals/land-mammals/trotting-hippos-can-fly-but-only-in-0-3-second-bursts-study-finds"
+  ],
+  "scenes": [
+    {
+      "text": "ช้างไม่เคยลอยพ้นพื้น|ทั้ง 4 เท้าพร้อมกัน|ต่อให้วิ่งเร็วที่สุด",
+      "video": "elephant walking",
+      "image": "an African elephant walking on dry grassland, side view"
+    },
+    {
+      "text": "ปี 2003 นักวิจัยถ่ายวิดีโอ|ช้างเอเชีย 42 ตัว|ขณะเดินและวิ่ง",
+      "image": "several Asian elephants walking along a long straight outdoor test track with a camera on a tripod beside it"
+    },
+    {
+      "text": "บางตัววิ่งได้เร็วราว|24 กิโลเมตรต่อชั่วโมง|แต่ทุกก้าวยังมี|อย่างน้อย 1 เท้าติดพื้น",
+      "video": "elephant running",
+      "image": "an Asian elephant moving fast along a dirt path, dust rising"
+    },
+    {
+      "text": "ทำไมถึงเป็นแบบนั้น|ยังพิสูจน์ไม่ได้ตรงๆ|นักวิจัยคาดว่า|แรงกระแทกสูงเกินไป",
+      "image": "a large elephant foot pressing into soft ground, close-up, dust"
+    },
+    {
+      "text": "นักวิทยาศาสตร์ยังเถียงกันว่า|ท่าเดินเร็วแบบนี้|นับเป็นการวิ่งไหม",
+      "video": "elephant herd savanna",
+      "image": "a herd of elephants walking quickly across a savanna at sunset"
+    },
+    {
+      "text": "สัตว์ตัวใหญ่บางชนิด|ทำได้ แต่ช้างทำไม่ได้|เช่นฮิปโปโปเตมัส|ที่วิ่งเร็วแล้วลอยทั้ง 4 เท้า",
+      "video": "hippopotamus",
+      "image": "a common hippopotamus trotting fast on land beside a river"
+    },
+    {
+      "text": "งานวิจัยปี 2024 พบว่า|ฮิปโปลอยได้ครั้งละราว 0.3 วินาที|แต่ช้างยังไม่เคยพบ|กดติดตาม หูผึ่ง ไว้นะ",
+      "image": "a hippopotamus mid-trot with all four feet off the ground on a riverbank, motion blur"
+    }
+  ],
+  "youtube_title": "ช้างกระโดดไม่ได้จริงไหม? 🐘 #shorts",
+  "caption": "ช้างไม่เคยลอยพ้นพื้นทั้ง 4 เท้า แม้วิ่งเร็วที่สุด แต่สาเหตุที่แน่ชัดยังพิสูจน์ไม่ได้\n\nข้อมูลอ้างอิงจาก มหาวิทยาลัยโคโลราโด, Nature, PeerJ และ Royal Veterinary College · วิดีโอบางส่วนจาก Pixabay · ภาพบางส่วนสร้างด้วย AI\n#หูผึ่ง #หูผึ่งความรู้ #ช้าง #ความรู้รอบตัว #รู้หรือไม่ #shorts"
+}
