@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T15:19+07:00",
+ "updatedAt": "2026-12-25T04:55+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -531,9 +531,9 @@
    "title": "ไวกิ้งใส่หมวกมีเขาจริงไหม?",
    "series": "history",
    "p": {
-    "yt": "queued",
-    "fb": "scheduled",
-    "tt": "scheduled"
+    "yt": "posted",
+    "fb": "posted",
+    "tt": "posted"
    }
   },
   {
@@ -543,7 +543,7 @@
    "title": "ทำไมต้องทุ่มกับโมง?",
    "series": "history",
    "p": {
-    "yt": "queued",
+    "yt": "scheduled",
     "fb": "scheduled",
     "tt": "scheduled"
    }
