@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:06+07:00",
+ "updatedAt": "2026-12-24T10:33+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -555,7 +555,31 @@
    "title": "ทีเร็กซ์ใกล้เรากว่าไหม?",
    "series": "history",
    "p": {
-    "yt": "queued"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "time": "12:00",
+   "id": "037-oldest-joke-sumerian",
+   "title": "มุกตลกเก่าที่สุดในโลก",
+   "series": "history",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "time": "18:00",
+   "id": "042-year-536-dark-sky",
+   "title": "ปี 536 ปีที่แย่ที่สุด?",
+   "series": "history",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -721,9 +745,9 @@
    "title": "นกฮูกตัวไหนหมุนคอไม่ได้?",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -852,7 +876,7 @@
    "cat": "",
    "date": "2026-12-24",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy010-night-owl/spy010-night-owl.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
