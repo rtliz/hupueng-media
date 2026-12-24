@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T04:53+07:00",
+ "updatedAt": "2026-12-24T07:42+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -543,8 +543,19 @@
    "title": "ทำไมต้องทุ่มกับโมง?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "queued",
     "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "time": "18:00",
+   "id": "034-trex-closer-to-us-than-stegosaurus",
+   "title": "ทีเร็กซ์ใกล้เรากว่าไหม?",
+   "series": "history",
+   "p": {
+    "yt": "queued"
    }
   },
   {
