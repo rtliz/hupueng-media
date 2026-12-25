@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T15:16+07:00",
+ "updatedAt": "2026-12-26T04:54+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -555,9 +555,9 @@
    "title": "ทีเร็กซ์ใกล้เรากว่าไหม?",
    "series": "history",
    "p": {
-    "yt": "scheduled",
-    "fb": "scheduled",
-    "tt": "scheduled"
+    "yt": "posted",
+    "fb": "posted",
+    "tt": "posted"
    }
   },
   {
@@ -567,9 +567,9 @@
    "title": "ช้างกระโดดไม่ได้จริงไหม?",
    "series": "knowledge",
    "p": {
-    "yt": "scheduled",
-    "fb": "scheduled",
-    "tt": "scheduled"
+    "yt": "posted",
+    "fb": "posted",
+    "tt": "posted"
    }
   },
   {
@@ -579,7 +579,7 @@
    "title": "มุกตลกเก่าที่สุดในโลก",
    "series": "history",
    "p": {
-    "yt": "queued",
+    "yt": "scheduled",
     "fb": "scheduled",
     "tt": "scheduled"
    }
