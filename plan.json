@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T15:15+07:00",
+ "updatedAt": "2026-12-25T15:16+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -1035,7 +1035,7 @@
    "cat": "",
    "date": "2026-12-25",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/062-butterflies-taste-with-feet/062-butterflies-taste-with-feet.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://carleton.ca/biology/cu-faq/do-butterflies-really-taste-through-their-feet/",
     "https://doaj.org/article/7fda6d6cac2e4bf88ee6156f09925cc9",
@@ -1049,7 +1049,7 @@
    "cat": "อารยธรรมโบราณ",
    "date": "2026-12-25",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/061-polynesian-star-navigation/061-polynesian-star-navigation.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://hokulea.com/polynesian-wayfin",
     "https://www.sciencelearn.org.nz/resources/622-the-star-compass-kapehu-whetu",
