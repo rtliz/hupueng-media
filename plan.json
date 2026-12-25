@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:07+07:00",
+ "updatedAt": "2026-12-25T10:32+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -567,7 +567,9 @@
    "title": "ช้างกระโดดไม่ได้จริงไหม?",
    "series": "knowledge",
    "p": {
-    "yt": "scheduled"
+    "yt": "scheduled",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -590,6 +592,17 @@
    "series": "history",
    "p": {
     "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "time": "12:00",
+   "id": "045-pompeii-thermopolium",
+   "title": "ฟาสต์ฟู้ดยุคโรมันขายอะไร?",
+   "series": "history",
+   "p": {
     "fb": "queued",
     "tt": "scheduled"
    }
@@ -769,9 +782,9 @@
    "title": "ราชาหนวดดำหนีเข้าโลกในตำนาน!",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -869,6 +882,17 @@
    }
   },
   {
+   "date": "2027-01-24",
+   "time": "12:00",
+   "id": "046-giants-causeway-columns",
+   "title": "เสาหินหกเหลี่ยม ใครสร้าง?",
+   "series": "midday",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
    "date": "2027-01-26",
    "time": "15:00",
    "id": "eng-07-water-bomber-scoop",
@@ -900,7 +924,7 @@
    "cat": "",
    "date": "2026-12-25",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy011-king-black-whiskers/spy011-king-black-whiskers.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
