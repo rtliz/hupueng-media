@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T15:17+07:00",
+ "updatedAt": "2026-12-27T03:45+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -591,9 +591,9 @@
    "title": "ปี 536 ปีที่แย่ที่สุด?",
    "series": "history",
    "p": {
-    "yt": "queued",
-    "fb": "scheduled",
-    "tt": "scheduled"
+    "yt": "posted",
+    "fb": "posted",
+    "tt": "posted"
    }
   },
   {
@@ -603,7 +603,7 @@
    "title": "ฟาสต์ฟู้ดยุคโรมันขายอะไร?",
    "series": "history",
    "p": {
-    "yt": "queued",
+    "yt": "scheduled",
     "fb": "scheduled",
     "tt": "scheduled"
    }
