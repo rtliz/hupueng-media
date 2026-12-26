@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T15:16+07:00",
+ "updatedAt": "2026-12-26T15:17+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -1079,7 +1079,7 @@
    "cat": "",
    "date": "2026-12-26",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/064-starfish-no-brain/064-starfish-no-brain.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://link.springer.com/10.3758/s13420-021-00492-3",
     "https://pressbooks.online.ucf.edu/bsc2011c/?p=386",
@@ -1093,7 +1093,7 @@
    "cat": "เรื่องแปลกในอดีต",
    "date": "2026-12-26",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/063-pyramid-builders-not-slaves/063-pyramid-builders-not-slaves.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html?page=all",
     "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/",
