@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T04:54+07:00",
+ "updatedAt": "2026-12-26T07:53+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -603,6 +603,7 @@
    "title": "ฟาสต์ฟู้ดยุคโรมันขายอะไร?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "queued",
     "tt": "scheduled"
    }
