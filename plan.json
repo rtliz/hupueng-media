@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:07+07:00",
+ "updatedAt": "2026-12-26T10:33+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -609,6 +609,28 @@
    }
   },
   {
+   "date": "2026-12-28",
+   "time": "18:00",
+   "id": "049-napoleon-not-short",
+   "title": "นโปเลียนเตี้ยจริงหรือ?",
+   "series": "history",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "time": "18:00",
+   "id": "053-carrington-solar-storm-1859",
+   "title": "พายุสุริยะ 1859 โทรเลขไหม้",
+   "series": "history",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
    "date": "2027-01-05",
    "time": "15:00",
    "id": "eng-01-carrier-arresting-wire",
@@ -795,9 +817,9 @@
    "title": "กริฟฟินมาจากฟอสซิลไดโนเสาร์?",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -937,7 +959,7 @@
    "cat": "",
    "date": "2026-12-26",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy012-legend-griffin/spy012-legend-griffin.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
