@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T03:45+07:00",
+ "updatedAt": "2026-12-27T07:35+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -615,6 +615,7 @@
    "title": "นโปเลียนเตี้ยจริงหรือ?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
