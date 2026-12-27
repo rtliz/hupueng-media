@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T15:18+07:00",
+ "updatedAt": "2026-12-27T15:20+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -1134,7 +1134,7 @@
    "cat": "",
    "date": "2026-12-27",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/066-dead-sea-float/066-dead-sea-float.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://science.nasa.gov/earth/earth-observatory/getting-saltier-145373/",
     "https://www.noaa.gov/jetstream/dead-max",
@@ -1148,7 +1148,7 @@
    "cat": "อารยธรรมโบราณ",
    "date": "2026-12-27",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/065-stonehenge-purpose-unknown/065-stonehenge-purpose-unknown.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/",
     "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/building-stonehenge/",
