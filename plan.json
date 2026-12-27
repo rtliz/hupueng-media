@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T10:07+07:00",
+ "updatedAt": "2026-12-27T10:33+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -632,6 +632,39 @@
    }
   },
   {
+   "date": "2026-12-30",
+   "time": "18:00",
+   "id": "055-roman-urine-tax",
+   "title": "ปัสสาวะมีภาษี ในกรุงโรม?",
+   "series": "history",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "time": "18:00",
+   "id": "059-eraser-bread-crumbs",
+   "title": "ยางลบยุคแรกคือขนมปัง",
+   "series": "history",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "time": "18:00",
+   "id": "061-polynesian-star-navigation",
+   "title": "ข้ามมหาสมุทรด้วยดวงดาว",
+   "series": "history",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
    "date": "2027-01-05",
    "time": "15:00",
    "id": "eng-01-carrier-arresting-wire",
@@ -830,9 +863,9 @@
    "title": "ม้าน้ำตัวผู้ตั้งท้อง! แมวปลอมเลยโป๊ะ",
    "series": "spy",
    "p": {
-    "yt": "planned",
-    "tt": "planned",
-    "fb": "planned"
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
    }
   },
   {
@@ -972,7 +1005,7 @@
    "cat": "",
    "date": "2026-12-27",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/spy013-legend-sea/spy013-legend-sea.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": []
   },
   {
