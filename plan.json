@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T15:20+07:00",
+ "updatedAt": "2026-12-28T15:22+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -1167,7 +1167,7 @@
    "cat": "",
    "date": "2026-12-28",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/068-smell-of-rain-petrichor/068-smell-of-rain-petrichor.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://www.csiro.au/en/news/All/Articles/2015/March/the-smell-of-rain-how-our-scientists-invented-a-new-word",
     "https://news.mit.edu/index.php/2015/rainfall-can-release-aerosols-0114",
@@ -1181,7 +1181,7 @@
    "cat": "อารยธรรมโบราณ",
    "date": "2026-12-28",
    "video": "https://github.com/rtliz/hupueng-media/releases/download/067-maya-collapse-not-vanished/067-maya-collapse-not-vanished.mp4",
-   "drafted": false,
+   "drafted": true,
    "sources": [
     "https://en.wikipedia.org/wiki/Classic_Maya_collapse",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4426404",
