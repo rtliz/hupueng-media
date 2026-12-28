@@ -1,0 +1,52 @@
+{
+  "id": "068-smell-of-rain-petrichor",
+  "series": "knowledge",
+  "experiment": [
+    "E1"
+  ],
+  "title": "กลิ่นฝนมาจากไหน?",
+  "sources": [
+    "https://www.csiro.au/en/news/All/Articles/2015/March/the-smell-of-rain-how-our-scientists-invented-a-new-word",
+    "https://news.mit.edu/index.php/2015/rainfall-can-release-aerosols-0114",
+    "https://www.smithsonianmag.com/smart-news/smell-rain-explained-180974692/",
+    "https://www.scientificamerican.com/blog/artful-amoeba/dirt-doesnt-smell-like-dirt/",
+    "https://www.popsci.com/science/smell-of-rain-petrichor-science/"
+  ],
+  "scenes": [
+    {
+      "text": "กลิ่นฝนไม่ได้มาจากน้ำฝน|แต่มาจากสิ่งที่อยู่|บนพื้นดินต่างหาก",
+      "video": "rain drops falling on dry dusty soil",
+      "image": "first raindrops hitting dry cracked soil, close-up"
+    },
+    {
+      "text": "ส่วนแรกคือน้ำมันจากพืช|ที่สะสมในดินและหิน|ตอนอากาศแห้งแล้ง|พอฝนตกก็ถูกปล่อยออกมา",
+      "video": "dry soil leaves",
+      "image": "dry leaves lying on dry rocky ground"
+    },
+    {
+      "text": "นักวิจัยออสเตรเลียสองคน|ตั้งชื่อกลิ่นนี้ในปี 1964|ว่า เพตริกอร์",
+      "image": "two 1960s scientists in a laboratory examining rock samples with glassware"
+    },
+    {
+      "text": "อีกส่วนคือสารจีออสมิน|ที่แบคทีเรียในดินบางชนิดสร้าง|ชื่อนี้แปลว่า กลิ่นดิน",
+      "video": "soil bacteria",
+      "image": "microscopic view of thread-like soil bacteria colonies, abstract blue and green"
+    },
+    {
+      "text": "จมูกของคนเรา|ไวต่อสารจีออสมินมาก|ปริมาณน้อยนิดเดียว|ก็ได้กลิ่นแล้ว",
+      "video": "woman smelling rain",
+      "image": "a person standing outdoors smiling with eyes closed breathing in after rain, green garden"
+    },
+    {
+      "text": "งานวิจัยของ MIT ปี 2015|พบว่าหยดฝนกระทบพื้นพรุน|ดักฟองอากาศเล็กๆ ไว้|แล้วฟองแตกปล่อยละอองขึ้นมา",
+      "video": "slow motion raindrop",
+      "image": "a raindrop hitting a porous surface forming tiny air bubbles and a mist of fine droplets, macro"
+    },
+    {
+      "text": "งานวิจัยยังพบว่า|แมลงหางดีดตัวจิ๋วชอบกลิ่นนี้|และอาจช่วยกระจายแบคทีเรีย|กดติดตาม หูผึ่ง ไว้นะ",
+      "image": "a tiny springtail insect on damp soil with moss, macro"
+    }
+  ],
+  "youtube_title": "กลิ่นฝนมาจากไหน? ไม่ใช่น้ำฝนนะ 🌧️👃 #shorts",
+  "caption": "กลิ่นฝนไม่ได้มาจากน้ำฝน แต่มาจากน้ำมันพืชและสารจากแบคทีเรียในดิน ตามไปดูกันว่าทำไมเราได้กลิ่น\n\nข้อมูลอ้างอิงจาก CSIRO, MIT, Smithsonian และ Scientific American · วิดีโอบางส่วนจาก Pixabay · ภาพบางส่วนสร้างด้วย AI\n#หูผึ่ง #หูผึ่งความรู้ #กลิ่นฝน #ความรู้รอบตัว #รู้หรือไม่ #shorts"
+}
