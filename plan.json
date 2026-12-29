@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T07:57+07:00",
+ "updatedAt": "2026-12-29T09:58+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -691,21 +691,9 @@
   },
   {
    "date": "2027-01-07",
-   "time": "12:00",
+   "time": "18:00",
    "id": "spy001-golden-bell",
    "title": "ใครขโมยกระดิ่งทอง?",
-   "series": "spy",
-   "p": {
-    "yt": "queued",
-    "fb": "scheduled",
-    "tt": "scheduled"
-   }
-  },
-  {
-   "date": "2027-01-08",
-   "time": "12:00",
-   "id": "spy002-black-whiskers",
-   "title": "เฉลย! ใครขโมยกระดิ่งทอง",
    "series": "spy",
    "p": {
     "yt": "queued",
@@ -727,7 +715,19 @@
   },
   {
    "date": "2027-01-09",
-   "time": "12:00",
+   "time": "18:00",
+   "id": "spy002-black-whiskers",
+   "title": "เฉลย! ใครขโมยกระดิ่งทอง",
+   "series": "spy",
+   "p": {
+    "yt": "queued",
+    "fb": "scheduled",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "time": "18:00",
    "id": "spy003-rainforest-chameleon",
    "title": "แมวสายลับในฝูงกิ้งก่า! ตัวไหนปลอม?",
    "series": "spy",
@@ -738,34 +738,10 @@
    }
   },
   {
-   "date": "2027-01-10",
-   "time": "12:00",
+   "date": "2027-01-11",
+   "time": "18:00",
    "id": "spy004-arctic-polar-bear",
    "title": "หมีขาวตัวไหนเป็นแมวปลอม?",
-   "series": "spy",
-   "p": {
-    "yt": "queued",
-    "fb": "scheduled",
-    "tt": "scheduled"
-   }
-  },
-  {
-   "date": "2027-01-11",
-   "time": "12:00",
-   "id": "spy005-savanna-zebra",
-   "title": "ม้าลายลายซ้ำกัน  แมวปลอมตัว!",
-   "series": "spy",
-   "p": {
-    "yt": "queued",
-    "fb": "scheduled",
-    "tt": "scheduled"
-   }
-  },
-  {
-   "date": "2027-01-12",
-   "time": "12:00",
-   "id": "spy006-pink-flamingo",
-   "title": "ฟลามิงโกตัวนี้ชมพูเพราะย้อมสี!",
    "series": "spy",
    "p": {
     "yt": "queued",
@@ -787,9 +763,9 @@
   },
   {
    "date": "2027-01-13",
-   "time": "12:00",
-   "id": "spy007-snow-leopard",
-   "title": "เสือดาวหิมะหางกุด  แมวปลอม!",
+   "time": "18:00",
+   "id": "spy005-savanna-zebra",
+   "title": "ม้าลายลายซ้ำกัน  แมวปลอมตัว!",
    "series": "spy",
    "p": {
     "yt": "queued",
@@ -799,21 +775,9 @@
   },
   {
    "date": "2027-01-14",
-   "time": "12:00",
-   "id": "spy008-ocean-shark",
-   "title": "ฉลามตัวไหนเป็นแมวปลอม?",
-   "series": "spy",
-   "p": {
-    "yt": "queued",
-    "fb": "scheduled",
-    "tt": "scheduled"
-   }
-  },
-  {
-   "date": "2027-01-15",
-   "time": "12:00",
-   "id": "spy009-penguin-musk-ox",
-   "title": "แมวปลอมตัวในวงวัวมัสก์!",
+   "time": "18:00",
+   "id": "spy006-pink-flamingo",
+   "title": "ฟลามิงโกตัวนี้ชมพูเพราะย้อมสี!",
    "series": "spy",
    "p": {
     "yt": "queued",
@@ -835,9 +799,9 @@
   },
   {
    "date": "2027-01-16",
-   "time": "12:00",
-   "id": "spy010-night-owl",
-   "title": "นกฮูกตัวไหนหมุนคอไม่ได้?",
+   "time": "18:00",
+   "id": "spy007-snow-leopard",
+   "title": "เสือดาวหิมะหางกุด  แมวปลอม!",
    "series": "spy",
    "p": {
     "yt": "queued",
@@ -847,9 +811,9 @@
   },
   {
    "date": "2027-01-17",
-   "time": "12:00",
-   "id": "spy011-king-black-whiskers",
-   "title": "ราชาหนวดดำหนีเข้าโลกในตำนาน!",
+   "time": "18:00",
+   "id": "spy008-ocean-shark",
+   "title": "ฉลามตัวไหนเป็นแมวปลอม?",
    "series": "spy",
    "p": {
     "yt": "queued",
@@ -859,21 +823,9 @@
   },
   {
    "date": "2027-01-18",
-   "time": "12:00",
-   "id": "spy012-legend-griffin",
-   "title": "กริฟฟินมาจากฟอสซิลไดโนเสาร์?",
-   "series": "spy",
-   "p": {
-    "yt": "queued",
-    "fb": "scheduled",
-    "tt": "scheduled"
-   }
-  },
-  {
-   "date": "2027-01-19",
-   "time": "12:00",
-   "id": "spy013-legend-sea",
-   "title": "ม้าน้ำตัวผู้ตั้งท้อง! แมวปลอมเลยโป๊ะ",
+   "time": "18:00",
+   "id": "spy009-penguin-musk-ox",
+   "title": "แมวปลอมตัวในวงวัวมัสก์!",
    "series": "spy",
    "p": {
     "yt": "queued",
@@ -895,9 +847,9 @@
   },
   {
    "date": "2027-01-20",
-   "time": "12:00",
-   "id": "spy014-legend-final",
-   "title": "ตอนจบ! จับราชาหนวดดำ  ภารกิจแมวสายลับ",
+   "time": "18:00",
+   "id": "spy010-night-owl",
+   "title": "นกฮูกตัวไหนหมุนคอไม่ได้?",
    "series": "spy",
    "p": {
     "yt": "queued",
@@ -907,24 +859,13 @@
   },
   {
    "date": "2027-01-21",
-   "time": "12:00",
-   "id": "036-who-invented-zero",
-   "title": "ใครเป็นคนคิดเลข 0?",
-   "series": "midday",
+   "time": "18:00",
+   "id": "spy011-king-black-whiskers",
+   "title": "ราชาหนวดดำหนีเข้าโลกในตำนาน!",
+   "series": "spy",
    "p": {
     "yt": "queued",
-    "fb": "queued",
-    "tt": "scheduled"
-   }
-  },
-  {
-   "date": "2027-01-22",
-   "time": "12:00",
-   "id": "041-darvaza-gates-of-hell",
-   "title": "ประตูนรกกลางทะเลทราย",
-   "series": "midday",
-   "p": {
-    "fb": "queued",
+    "fb": "scheduled",
     "tt": "scheduled"
    }
   },
@@ -942,23 +883,37 @@
   },
   {
    "date": "2027-01-23",
-   "time": "12:00",
-   "id": "044-why-60-minutes-hour",
-   "title": "ทำไม 1 ชั่วโมงมี 60 นาที?",
-   "series": "midday",
+   "time": "18:00",
+   "id": "spy012-legend-griffin",
+   "title": "กริฟฟินมาจากฟอสซิลไดโนเสาร์?",
+   "series": "spy",
    "p": {
-    "fb": "queued",
+    "yt": "queued",
+    "fb": "scheduled",
     "tt": "scheduled"
    }
   },
   {
    "date": "2027-01-24",
-   "time": "12:00",
-   "id": "046-giants-causeway-columns",
-   "title": "เสาหินหกเหลี่ยม ใครสร้าง?",
-   "series": "midday",
+   "time": "18:00",
+   "id": "spy013-legend-sea",
+   "title": "ม้าน้ำตัวผู้ตั้งท้อง! แมวปลอมเลยโป๊ะ",
+   "series": "spy",
    "p": {
-    "fb": "queued",
+    "yt": "queued",
+    "fb": "scheduled",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-01-25",
+   "time": "18:00",
+   "id": "spy014-legend-final",
+   "title": "ตอนจบ! จับราชาหนวดดำ  ภารกิจแมวสายลับ",
+   "series": "spy",
+   "p": {
+    "yt": "queued",
+    "fb": "scheduled",
     "tt": "scheduled"
    }
   },
@@ -975,6 +930,29 @@
    }
   },
   {
+   "date": "2027-01-27",
+   "time": "18:00",
+   "id": "036-who-invented-zero",
+   "title": "ใครเป็นคนคิดเลข 0?",
+   "series": "midday",
+   "p": {
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-01-28",
+   "time": "18:00",
+   "id": "041-darvaza-gates-of-hell",
+   "title": "ประตูนรกกลางทะเลทราย",
+   "series": "midday",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
    "date": "2027-01-29",
    "time": "18:00",
    "id": "eng-08-maglev",
@@ -982,6 +960,28 @@
    "series": "eng",
    "p": {
     "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "time": "18:00",
+   "id": "044-why-60-minutes-hour",
+   "title": "ทำไม 1 ชั่วโมงมี 60 นาที?",
+   "series": "midday",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-01-31",
+   "time": "18:00",
+   "id": "046-giants-causeway-columns",
+   "title": "เสาหินหกเหลี่ยม ใครสร้าง?",
+   "series": "midday",
+   "p": {
     "fb": "queued",
     "tt": "scheduled"
    }
