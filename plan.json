@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T10:33+07:00",
+ "updatedAt": "2026-12-29T10:55+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -651,6 +651,7 @@
    "title": "ยางลบยุคแรกคือขนมปัง",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
@@ -662,6 +663,7 @@
    "title": "ข้ามมหาสมุทรด้วยดวงดาว",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
@@ -673,6 +675,7 @@
    "title": "ผีเสื้อชิมรสด้วยเท้า?",
    "series": "knowledge",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
@@ -684,6 +687,19 @@
    "title": "คนสร้างพีระมิดไม่ใช่ทาส",
    "series": "history",
    "p": {
+    "yt": "queued",
+    "fb": "scheduled",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "time": "18:00",
+   "id": "065-stonehenge-purpose-unknown",
+   "title": "สโตนเฮนจ์สร้างไว้ทำอะไร",
+   "series": "history",
+   "p": {
+    "yt": "queued",
     "fb": "queued",
     "tt": "scheduled"
    }
@@ -697,6 +713,18 @@
    "p": {
     "yt": "queued",
     "fb": "scheduled",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "time": "18:00",
+   "id": "067-maya-collapse-not-vanished",
+   "title": "อารยธรรมมายาหายไปไหน?",
+   "series": "history",
+   "p": {
+    "yt": "queued",
+    "fb": "queued",
     "tt": "scheduled"
    }
   },
@@ -959,6 +987,7 @@
    "title": "ประตูนรกกลางทะเลทราย",
    "series": "midday",
    "p": {
+    "yt": "queued",
     "fb": "queued",
     "tt": "scheduled"
    }
@@ -982,6 +1011,7 @@
    "title": "ทำไม 1 ชั่วโมงมี 60 นาที?",
    "series": "midday",
    "p": {
+    "yt": "queued",
     "fb": "queued",
     "tt": "scheduled"
    }
@@ -993,6 +1023,7 @@
    "title": "เสาหินหกเหลี่ยม ใครสร้าง?",
    "series": "midday",
    "p": {
+    "yt": "queued",
     "fb": "queued",
     "tt": "scheduled"
    }
