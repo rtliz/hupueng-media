@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T15:41+07:00",
+ "updatedAt": "2026-12-29T15:46+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -1202,6 +1202,18 @@
    "id": "076-first-phone-call-words",
    "title": "โทรศัพท์สายแรกพูดอะไร",
    "series": "history",
+   "p": {
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-02-16",
+   "time": "18:00",
+   "id": "eng-13-arch-dam",
+   "title": "เขื่อนฮูเวอร์ใช้รูปโค้งกั้นน้ำทะเลสาบได้ยังไง",
+   "series": "eng",
    "p": {
     "yt": "queued",
     "fb": "queued",
