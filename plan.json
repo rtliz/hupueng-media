@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T09:58+07:00",
+ "updatedAt": "2026-12-29T10:33+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -678,6 +678,17 @@
    }
   },
   {
+   "date": "2027-01-03",
+   "time": "18:00",
+   "id": "063-pyramid-builders-not-slaves",
+   "title": "คนสร้างพีระมิดไม่ใช่ทาส",
+   "series": "history",
+   "p": {
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
    "date": "2027-01-05",
    "time": "18:00",
    "id": "eng-01-carrier-arresting-wire",
@@ -925,7 +936,7 @@
    "series": "eng",
    "p": {
     "yt": "queued",
-    "fb": "queued",
+    "fb": "scheduled",
     "tt": "scheduled"
    }
   },
