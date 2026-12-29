@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T15:22+07:00",
+ "updatedAt": "2026-12-29T07:35+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -615,9 +615,9 @@
    "title": "นโปเลียนเตี้ยจริงหรือ?",
    "series": "history",
    "p": {
-    "yt": "scheduled",
-    "fb": "scheduled",
-    "tt": "scheduled"
+    "yt": "posted",
+    "fb": "posted",
+    "tt": "posted"
    }
   },
   {
@@ -627,7 +627,7 @@
    "title": "พายุสุริยะ 1859 โทรเลขไหม้",
    "series": "history",
    "p": {
-    "yt": "queued",
+    "yt": "scheduled",
     "fb": "scheduled",
     "tt": "scheduled"
    }
@@ -639,6 +639,7 @@
    "title": "ปัสสาวะมีภาษี ในกรุงโรม?",
    "series": "history",
    "p": {
+    "yt": "queued",
     "fb": "scheduled",
     "tt": "scheduled"
    }
