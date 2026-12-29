@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T11:19+07:00",
+ "updatedAt": "2026-12-29T15:41+07:00",
  "postTime": "18:00",
  "calendar": [
   {
@@ -1233,6 +1233,18 @@
    }
   },
   {
+   "date": "2027-02-19",
+   "time": "18:00",
+   "id": "eng-14-thames-barrier",
+   "title": "ประตูยักษ์ใต้แม่น้ำเทมส์",
+   "series": "eng",
+   "p": {
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
    "date": "2027-02-20",
    "time": "18:00",
    "id": "079-tunguska-no-crater",
@@ -1269,6 +1281,18 @@
    }
   },
   {
+   "date": "2027-02-23",
+   "time": "18:00",
+   "id": "eng-15-rocket-sound-suppression",
+   "title": "ทำไมต้องเทน้ำใส่จรวด",
+   "series": "eng",
+   "p": {
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
    "date": "2027-02-24",
    "time": "18:00",
    "id": "082-shortest-war-38-minutes",
@@ -1286,6 +1310,18 @@
    "id": "083-boston-molasses-flood",
    "title": "น้ำท่วมกากน้ำตาล",
    "series": "history",
+   "p": {
+    "yt": "queued",
+    "fb": "queued",
+    "tt": "scheduled"
+   }
+  },
+  {
+   "date": "2027-02-26",
+   "time": "18:00",
+   "id": "eng-16-crawler-transporter",
+   "title": "รถยักษ์ที่แบกจรวดทั้งลำ",
+   "series": "eng",
    "p": {
     "yt": "queued",
     "fb": "queued",
